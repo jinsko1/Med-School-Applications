@@ -41,7 +41,7 @@ You can also target a single draft:
 python3 scripts/render_review_site.py schools/wake-forest/essays/prompt-05.draft.md
 ```
 
-Targeted rendering updates the matching essay page(s), any affected school dashboard(s), and `review/essays.html` without regenerating every essay page.
+Targeted rendering updates the matching essay page(s), any affected school dashboard(s), and the essay review homepage at `review/index.html` without regenerating every essay page. `review/essays.html` remains available for existing links.
 
 9. Refresh PubMed-based school research paper blurbs when needed with:
 
@@ -54,8 +54,9 @@ python3 scripts/fetch_school_research_papers.py
 - Treat prompt metadata as a drafting aid, not as a substitute for checking each school’s live portal when secondaries open.
 - The active MD school list currently includes 32 schools.
 - Shared draft sync details live in `docs/process/shared-essay-sync.md`.
-- School-list percentages are heuristic prioritization estimates, not real admissions probabilities. Details live in `docs/process/school-list-estimates.md`.
+- School-list percentages are unvalidated planning heuristics. After an interview, a sourced historical cohort benchmark replaces the pre-interview figure; rejection shows 0%. Personal post-interview probabilities cannot be calculated from these aggregate data. Details and sources live in `docs/process/school-list-estimates.md`.
 - School research paper blurbs are curated PubMed-affiliated results stored in `data/school_research_papers.json`; weak matches are intentionally left blank, and any paper should still be verified before naming it in a final essay.
 - Major contribution cards live in `data/school_major_contributions.json`; read the writer note because some are alumni, parent-university, namesake, or health-system contributions rather than discoveries made directly inside the current MD program.
 - Live secondary portal links live in `data/secondary_portals.json`; add new schools there as portals arrive.
 - Completed secondary essay checkmarks live in `data/school_completion_status.json`; add a school slug there when every secondary essay for that school is done.
+- Interview and admissions outcomes live in `data/school_application_status.json`, separately from secondary completion. Rebuild the affected school after updating a status.

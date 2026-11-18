@@ -1,4 +1,4 @@
-name: Deploy recs site
+name: Deploy essay review site
 
 on:
   push:
@@ -8,9 +8,9 @@ on:
       - "data/**"
       - "docs/**"
       - "essays/**"
-      - "Resume/Resume.pdf"
       - "schools/**"
       - "scripts/enrich_school_metadata.py"
+      - "scripts/admissions_estimates.py"
       - "scripts/fetch_school_research_papers.py"
       - "scripts/render_review_site.py"
       - "scripts/sync_shared_essay_drafts.py"

@@ -34,4 +34,4 @@
 
 ## School Metadata
 - Why-school fact: UW is an integrated school of medicine and public health; its ForWard curriculum deliberately blends basic, clinical, and public-health sciences with community-based application.
-- Heuristic list estimate: ~1%
+- Admissions figure: ~50% (historical post-interview benchmark)

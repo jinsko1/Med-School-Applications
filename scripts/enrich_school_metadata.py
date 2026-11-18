@@ -3,9 +3,12 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from pathlib import Path
+
+from admissions_estimates import apply_application_chance, chance_display, load_chance_inputs
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -98,11 +101,13 @@ def normalize(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 
-def load_msar_profiles() -> dict[str, dict]:
+def load_msar_profiles(only_slugs: set[str] | None = None) -> dict[str, dict]:
     summary = json.loads(MSAR_SUMMARY_JSON.read_text(encoding="utf-8"))
     by_name = {normalize(item["shortName"]): item for item in summary}
     profiles: dict[str, dict] = {}
     for slug, msar_name in MSAR_NAME_BY_SLUG.items():
+        if only_slugs is not None and slug not in only_slugs:
+            continue
         item = by_name.get(normalize(msar_name))
         if not item:
             continue
@@ -244,6 +249,7 @@ def estimate_chance(school: dict, profile: dict | None) -> dict[str, object]:
     )
     return {
         "estimated_admit_chance_percent": percent,
+        "estimated_admit_chance_kind": "pre_interview_heuristic",
         "estimated_admit_chance_label": label,
         "estimated_admit_chance_basis": basis,
         "estimated_admit_chance_assumptions": APPLICANT_ASSUMPTIONS,
@@ -258,24 +264,37 @@ def update_school_readme(school: dict) -> None:
     section = (
         "## School Metadata\n"
         f"- Why-school fact: {school['why_school_fact']}\n"
-        f"- Heuristic list estimate: ~{school['estimated_admit_chance_percent']}%\n"
+        f"- Admissions figure: {chance_display(school)} ({school['estimated_admit_chance_label']})\n"
     )
     text = re.sub(r"\n## School Metadata\n.*?(?=\n## |\Z)", "\n", text, flags=re.S).rstrip() + "\n\n" + section
     readme_path.write_text(text, encoding="utf-8")
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--school", action="append", default=[], help="Update only this school slug; may be repeated.")
+    args = parser.parse_args()
     schools = json.loads(SCHOOLS_JSON.read_text(encoding="utf-8"))
-    profiles = load_msar_profiles()
+    selected = set(args.school)
+    unknown = selected - {school["slug"] for school in schools}
+    if unknown:
+        parser.error(f"Unknown school slug(s): {', '.join(sorted(unknown))}")
+    statuses, references = load_chance_inputs(ROOT)
+    profiles = load_msar_profiles(selected or None)
+    updated = 0
     for school in schools:
         slug = school["slug"]
+        if selected and slug not in selected:
+            continue
         profile = profiles.get(slug)
         school["why_school_fact"] = WHY_SCHOOL_FACTS[slug]
         school["why_school_fact_source"] = "Cached 2027 MSAR profile plus official admissions page listed in this school metadata."
         school.update(estimate_chance(school, profile))
+        school.update(apply_application_chance(school, statuses.get(slug), references.get(slug)))
         update_school_readme(school)
+        updated += 1
     SCHOOLS_JSON.write_text(json.dumps(schools, indent=2), encoding="utf-8")
-    print(f"Enriched {len(schools)} school metadata records.")
+    print(f"Enriched {updated} school metadata records.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,20 @@
+{
+  "wisconsin": {
+    "year": 2025,
+    "population": "overall applicant pool (all residency groups)",
+    "offers": 298,
+    "interviews": 593,
+    "checked_on": "2026-11-18",
+    "limitations": "Admit.org reports these historical counts; they are not independently confirmed offer counts from UW or live MSAR. This is an overall cohort benchmark, not a California/out-of-state or personalized acceptance probability. The local cached 2027 MSAR profile separately lists 270 nonresident interviews and 43 nonresident matriculants, but not nonresident acceptance offers, so 43/270 must not be labeled an acceptance rate. UW's current 2026 entering-class page lists 586 interviews and a 171-student entering class; those different-year figures are not mixed with the 2025 offer counts.",
+    "sources": [
+      {
+        "label": "Admit.org: 2025 applications, interviews and admits (secondary source)",
+        "url": "https://med.admit.org/school-rankings/university-of-wisconsin-school-of-medicine-and-public-health"
+      },
+      {
+        "label": "UW: 2026 entering-class statistics (does not establish total offers)",
+        "url": "https://www.med.wisc.edu/education/md-program/admissions/entering-class-profile/"
+      }
+    ]
+  }
+}

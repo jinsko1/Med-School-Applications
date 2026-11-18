@@ -30,4 +30,4 @@
 
 ## School Metadata
 - Why-school fact: Virginia Tech Carilion requires every student to complete a hypothesis-driven research project guided by a mentoring team and presented in a scholarly format.
-- Heuristic list estimate: ~2%
+- Admissions figure: 0% (known rejection)

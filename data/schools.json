@@ -323,15 +323,28 @@
     ],
     "why_school_fact": "Virginia Tech Carilion requires every student to complete a hypothesis-driven research project guided by a mentoring team and presented in a scholarly format.",
     "why_school_fact_source": "Cached 2027 MSAR profile plus official admissions page listed in this school metadata.",
-    "estimated_admit_chance_percent": 2,
-    "estimated_admit_chance_label": "reach",
-    "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style nonres applicant/interview/matriculant counts (5458 applied, 243 interviewed, 43 matriculated when available), school medians GPA 3.82 / MCAT 513, public out-of-state penalty, and research alignment, service alignment, leadership alignment.",
+    "estimated_admit_chance_percent": 0,
+    "estimated_admit_chance_label": "known rejection",
+    "estimated_admit_chance_basis": "0% for this application cycle because you reported a rejection. This is a known outcome, not an estimate of your competitiveness in future cycles.",
     "estimated_admit_chance_assumptions": {
       "resident_state": "CA",
       "gpa": 3.73,
       "mcat": 520,
       "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
-    }
+    },
+    "estimated_admit_chance_kind": "known_outcome",
+    "pre_interview_admit_chance": {
+      "estimated_admit_chance_percent": 2,
+      "estimated_admit_chance_label": "reach",
+      "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style nonres applicant/interview/matriculant counts (5458 applied, 243 interviewed, 43 matriculated when available), school medians GPA 3.82 / MCAT 513, public out-of-state penalty, and research alignment, service alignment, leadership alignment.",
+      "estimated_admit_chance_assumptions": {
+        "resident_state": "CA",
+        "gpa": 3.73,
+        "mcat": 520,
+        "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
+      }
+    },
+    "estimated_admit_chance_sources": []
   },
   {
     "name": "Vermont Larner College of Medicine",
@@ -459,15 +472,37 @@
     ],
     "why_school_fact": "UW is an integrated school of medicine and public health; its ForWard curriculum deliberately blends basic, clinical, and public-health sciences with community-based application.",
     "why_school_fact_source": "Cached 2027 MSAR profile plus official admissions page listed in this school metadata.",
-    "estimated_admit_chance_percent": 1,
-    "estimated_admit_chance_label": "reach",
-    "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style nonres applicant/interview/matriculant counts (7024 applied, 270 interviewed, 43 matriculated when available), school medians GPA 3.87 / MCAT 512, public out-of-state penalty, and research alignment, service alignment, health-equity alignment.",
+    "estimated_admit_chance_percent": 50,
+    "estimated_admit_chance_label": "historical post-interview benchmark",
+    "estimated_admit_chance_basis": "Historical 2025 overall applicant pool (all residency groups) post-interview offer rate: 298 offers / 593 interviews = 50.3%. Admit.org reports these historical counts; they are not independently confirmed offer counts from UW or live MSAR. This is an overall cohort benchmark, not a California/out-of-state or personalized acceptance probability. The local cached 2027 MSAR profile separately lists 270 nonresident interviews and 43 nonresident matriculants, but not nonresident acceptance offers, so 43/270 must not be labeled an acceptance rate. UW's current 2026 entering-class page lists 586 interviews and a 171-student entering class; those different-year figures are not mixed with the 2025 offer counts. Your GPA, MCAT, activities and interview performance cannot be translated into a validated personal probability using these aggregate counts. No additional GPA, MCAT, mission-fit or residency multiplier is applied after interview. Sources checked 2026-11-18.",
     "estimated_admit_chance_assumptions": {
       "resident_state": "CA",
       "gpa": 3.73,
       "mcat": 520,
       "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
-    }
+    },
+    "estimated_admit_chance_kind": "post_interview_reference",
+    "pre_interview_admit_chance": {
+      "estimated_admit_chance_percent": 1,
+      "estimated_admit_chance_label": "reach",
+      "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style nonres applicant/interview/matriculant counts (7024 applied, 270 interviewed, 43 matriculated when available), school medians GPA 3.87 / MCAT 512, public out-of-state penalty, and research alignment, service alignment, health-equity alignment.",
+      "estimated_admit_chance_assumptions": {
+        "resident_state": "CA",
+        "gpa": 3.73,
+        "mcat": 520,
+        "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
+      }
+    },
+    "estimated_admit_chance_sources": [
+      {
+        "label": "Admit.org: 2025 applications, interviews and admits (secondary source)",
+        "url": "https://med.admit.org/school-rankings/university-of-wisconsin-school-of-medicine-and-public-health"
+      },
+      {
+        "label": "UW: 2026 entering-class statistics (does not establish total offers)",
+        "url": "https://www.med.wisc.edu/education/md-program/admissions/entering-class-profile/"
+      }
+    ]
   },
   {
     "name": "Medical College of Wisconsin",

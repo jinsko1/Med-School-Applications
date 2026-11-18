@@ -148,5 +148,15 @@
     "label": "Hackensack Meridian Secondary Portal",
     "url": "https://applymd.hmsom.org/et.ashx?e=146059&uc=1&url=jZsExuQ88F3u5jP7UoEzrb7F8qxv2cFUI3sOVUnTWJsvOnWir1uCgvlzBISTDnIVM4Qvxfaw8I5c8YSNORY8z%2bGbLXmdzr8rzgNuL4L7LpM%3d",
     "status": "received"
+  },
+  "cusm": {
+    "label": "CUSM Secondary Portal",
+    "url": "https://applymd.cusm.edu/Security/Login.aspx",
+    "status": "received"
+  },
+  "roseman": {
+    "label": "Roseman Secondary Portal",
+    "url": "https://applymedicine.roseman.edu/Security/Login.aspx",
+    "status": "received"
   }
 }

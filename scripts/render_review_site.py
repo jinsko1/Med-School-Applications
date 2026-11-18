@@ -6,11 +6,14 @@ import json
 import os
 import re
 import shutil
+from datetime import date
 from functools import lru_cache
 from pathlib import Path
 
 import mistune
 from jinja2 import Template
+
+from admissions_estimates import apply_application_chance, chance_display, load_chance_inputs
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,217 +24,18 @@ SCHOOL_PAPERS_JSON = ROOT / "data" / "school_research_papers.json"
 SCHOOL_MAJOR_CONTRIBUTIONS_JSON = ROOT / "data" / "school_major_contributions.json"
 SECONDARY_PORTALS_JSON = ROOT / "data" / "secondary_portals.json"
 SCHOOL_COMPLETION_STATUS_JSON = ROOT / "data" / "school_completion_status.json"
+SCHOOL_APPLICATION_STATUS_JSON = ROOT / "data" / "school_application_status.json"
 _SHARED_GROUPS: list[dict] | None = None
 _SCHOOL_METADATA: dict[str, dict] | None = None
 _SCHOOL_PAPERS: dict[str, list[dict]] | None = None
 _SCHOOL_MAJOR_CONTRIBUTIONS: dict[str, dict] | None = None
 _SECONDARY_PORTALS: dict[str, dict] | None = None
 _SCHOOL_COMPLETION_STATUS: dict[str, dict] | None = None
+UF_DATALESS = 0x40000000
 
 markdown = mistune.create_markdown(
     escape=False,
     plugins=["strikethrough", "table", "url"],
-)
-
-
-HOME_TEMPLATE = Template(
-    """<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="googlebot" content="noindex, nofollow">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="shortcut icon" type="image/png" href="favicon.png">
-  <title>Jin's Recommendation Materials</title>
-  <style>
-    :root {
-      --bg: #f6f1e8;
-      --paper: #fffdf8;
-      --ink: #1e1b18;
-      --muted: #655e57;
-      --line: #d8cdc1;
-      --accent: #355c5a;
-      --accent-soft: #e3efee;
-      --warm: #8b5e3c;
-      --shadow: 0 18px 45px rgba(60, 42, 24, 0.08);
-    }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at top left, rgba(139, 94, 60, 0.08), transparent 28%),
-        linear-gradient(180deg, #f8f3ea 0%, #f1ebe2 100%);
-      line-height: 1.65;
-    }
-
-    .shell {
-      width: min(960px, calc(100vw - 32px));
-      margin: 28px auto 48px;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, rgba(53, 92, 90, 0.96), rgba(72, 120, 110, 0.93));
-      color: white;
-      padding: 34px 32px 30px;
-      border-radius: 20px;
-      box-shadow: var(--shadow);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      right: -34px;
-      bottom: -46px;
-      width: 210px;
-      height: 210px;
-      background: rgba(255,255,255,0.14);
-      -webkit-mask: url("/medicine-logo.png") center / contain no-repeat;
-      mask: url("/medicine-logo.png") center / contain no-repeat;
-      pointer-events: none;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(32px, 5vw, 48px);
-      line-height: 1.08;
-    }
-
-    .subtitle {
-      max-width: 720px;
-      margin-top: 12px;
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      opacity: 0.92;
-    }
-
-    .button-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 22px;
-    }
-
-    .button-card {
-      display: grid;
-      grid-template-columns: 54px minmax(0, 1fr);
-      gap: 14px;
-      align-items: center;
-      min-height: 116px;
-      padding: 18px;
-      color: var(--ink);
-      text-decoration: none;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      box-shadow: var(--shadow);
-      transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
-    }
-
-    .button-card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(53, 92, 90, 0.4);
-      box-shadow: 0 22px 50px rgba(60, 42, 24, 0.12);
-    }
-
-    .icon-mark {
-      width: 54px;
-      height: 54px;
-      display: grid;
-      place-items: center;
-      border-radius: 16px;
-      color: white;
-      background: var(--accent);
-    }
-
-    .icon-mark svg {
-      width: 30px;
-      height: 30px;
-      stroke: currentColor;
-      stroke-width: 1.9;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      fill: none;
-    }
-
-    .button-title {
-      display: block;
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .button-detail {
-      display: block;
-      margin-top: 4px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    @media (max-width: 820px) {
-      .button-grid { grid-template-columns: 1fr; }
-      .hero { padding: 28px 24px; }
-    }
-  </style>
-</head>
-<body>
-  <main class="shell">
-    <section class="hero">
-      <h1>Jin's Recommendation Materials</h1>
-      <div class="subtitle">A small set of medical school application materials for recommendation letter writers.</div>
-      <div class="subtitle">Ideal deadline: May 28</div>
-    </section>
-    <nav class="button-grid" aria-label="Recommendation materials">
-      <a class="button-card" href="https://jinsko.com/">
-        <span class="icon-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3c2.2 2.5 3.4 5.5 3.4 9s-1.2 6.5-3.4 9"></path><path d="M12 3c-2.2 2.5-3.4 5.5-3.4 9s1.2 6.5 3.4 9"></path></svg>
-        </span>
-        <span>
-          <span class="button-title">Professional Website</span>
-          <span class="button-detail">jinsko.com</span>
-        </span>
-      </a>
-      <a class="button-card" href="/Resume/Resume.pdf">
-        <span class="icon-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v5h5"></path><path d="M9.5 13h5"></path><path d="M9.5 16h5"></path><path d="M9.5 10h2"></path></svg>
-        </span>
-        <span>
-          <span class="button-title">Resume</span>
-          <span class="button-detail">PDF</span>
-        </span>
-      </a>
-      <a class="button-card" href="/MCAT%20Score.pdf">
-        <span class="icon-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4 19V5"></path><path d="M4 19h16"></path><path d="M8 16v-5"></path><path d="M12 16V8"></path><path d="M16 16v-7"></path><path d="M20 16v-3"></path></svg>
-        </span>
-        <span>
-          <span class="button-title">MCAT Score</span>
-          <span class="button-detail">520: 131 / 129 / 130 / 130</span>
-        </span>
-      </a>
-      <a class="button-card" href="/essays.html">
-        <span class="icon-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-1.5z"></path><path d="M8 7h6"></path><path d="M8 11h8"></path><path d="M8 15h5"></path></svg>
-        </span>
-        <span>
-          <span class="button-title">Essay Review Pages</span>
-          <span class="button-detail">Primary and school essays</span>
-        </span>
-      </a>
-    </nav>
-  </main>
-</body>
-</html>
-"""
 )
 
 
@@ -571,6 +375,53 @@ PAGE_TEMPLATE = Template(
       padding-right: 112px;
     }
 
+    .school-card.application-interviewed {
+      border-color: #3976a4;
+    }
+
+    .school-card.application-rejected {
+      border-color: #b24a42;
+    }
+
+    .application-status {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      width: fit-content;
+      margin: 0;
+      padding: 7px 11px;
+      border: 1px solid;
+      border-radius: 12px;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .application-status.status-interviewed {
+      color: #194a70;
+      background: #e7f1fa;
+      border-color: #aac9e0;
+    }
+
+    .application-status.status-rejected {
+      color: #842e29;
+      background: #fbece9;
+      border-color: #e0aaa4;
+    }
+
+    .application-status time {
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    .hero > .application-status {
+      position: relative;
+      z-index: 1;
+      margin-top: 14px;
+    }
+
     .completion-badge {
       position: absolute;
       top: 14px;
@@ -785,18 +636,21 @@ PAGE_TEMPLATE = Template(
   </style>
 </head>
 <body>
+  {% macro application_badge(status) -%}
+    {% if status %}
+    <p class="application-status status-{{ status.status }}" aria-label="Application status: {{ status.label }}">
+      <span>{{ status.label }}</span>
+      {% if status.event_date %}<time datetime="{{ status.event_date }}">{{ status.date_label }}</time>{% endif %}
+    </p>
+    {% endif %}
+  {%- endmacro %}
   <main class="shell">
     {% if kind == "index" %}
       <section class="hero">
         <h1>{{ page_title }}</h1>
         <div class="subtitle">Start with a school, then click into only the essays and context you need.</div>
-        <div class="hero-actions">
-          <a class="home-button" href="https://recs.jinsko.com/">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8"></path><path d="M5 10v10h14V10"></path><path d="M9 20v-6h6v6"></path></svg>
-            Home
-          </a>
-        </div>
       </section>
+      <p class="note">Percentages are unvalidated planning estimates, not personal probabilities. Interviewed schools use historical cohort offer rates when available; rejected applications show 0%. Open a school for details; updated figures include their basis and sources.</p>
       {% if progress %}
       <section class="progress-card" aria-label="Secondary essay completion progress">
         <div class="progress-topline">
@@ -834,19 +688,21 @@ PAGE_TEMPLATE = Template(
       {% endif %}
       <section class="school-grid" aria-label="School essay dashboards">
         {% for school in schools %}
-        <a class="school-card{% if school.completion_status %} is-complete{% endif %}" href="{{ school.href }}">
+        <a class="school-card{% if school.completion_status %} is-complete{% endif %}{% if school.application_status %} application-{{ school.application_status.status }}{% endif %}" href="{{ school.href }}">
           {% if school.completion_status %}
           <span class="completion-badge" aria-label="Secondary essays complete">
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 8.4 6.5 11.6 12.8 4.4"></path></svg>
             Done
           </span>
           {% endif %}
-          <h2>{{ school.display_name }}</h2>
+          <h2 title="{{ school.estimated_admit_chance_basis | e }}">{{ school.display_name }}</h2>
+          {{ application_badge(school.application_status) }}
           <p class="school-card-meta">
             <span class="chip">{{ school.location or "Location not listed" }}</span>
             <span class="chip">GPA {{ school.median_gpa or "N/A" }}</span>
             <span class="chip">MCAT {{ school.median_mcat or "N/A" }}</span>
             <span class="chip">{{ school.essay_count }} essays</span>
+            {% if school.estimated_admit_chance_kind == "post_interview_reference" %}<span class="chip">Historical post-interview benchmark</span>{% endif %}
             {% if school.secondary_portal %}<span class="chip">Portal live</span>{% endif %}
           </p>
           <p class="school-card-fact">{{ school.why_school_fact }}</p>
@@ -864,14 +720,15 @@ PAGE_TEMPLATE = Template(
         <div class="eyebrow">School Dashboard</div>
         <h1>{{ page_title }}</h1>
         <div class="subtitle">{{ school.why_school_fact }}</div>
+        {{ application_badge(application_status) }}
         <div class="grid">
-          <div class="stat"><div class="stat-label">Estimate</div><div class="stat-value">~{{ school.estimated_admit_chance_percent }}%</div></div>
+          <div class="stat"><div class="stat-label">{{ "Historical Interview Offer Rate" if school.estimated_admit_chance_kind == "post_interview_reference" else "Outcome" if school.estimated_admit_chance_kind == "known_outcome" else "Estimate" }}</div><div class="stat-value">{{ school.chance_display }}</div></div>
           <div class="stat"><div class="stat-label">GPA Median</div><div class="stat-value">{{ school.median_gpa or "N/A" }}</div></div>
           <div class="stat"><div class="stat-label">MCAT Median</div><div class="stat-value">{{ school.median_mcat or "N/A" }}</div></div>
           <div class="stat"><div class="stat-label">Essays</div><div class="stat-value">{{ entries | length }}</div></div>
         </div>
         <div class="hero-actions">
-          <a class="home-button" href="../../essays.html">
+          <a class="home-button" href="../../index.html">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
             All Schools
           </a>
@@ -884,6 +741,13 @@ PAGE_TEMPLATE = Template(
         </div>
       </section>
       <section class="section-grid">
+        <article class="card">
+          <h2>Admissions Figure: Basis and Limits</h2>
+          <p>{{ school.estimated_admit_chance_basis }}</p>
+          {% for source in school.estimated_admit_chance_sources %}
+          <p><a href="{{ source.url | e }}">{{ source.label }}</a></p>
+          {% endfor %}
+        </article>
         <article class="card">
           <h2>School Details</h2>
           <ul class="meta-table">
@@ -957,6 +821,7 @@ PAGE_TEMPLATE = Template(
         {% if subtitle %}
         <div class="subtitle">{{ subtitle }}</div>
         {% endif %}
+        {{ application_badge(application_status) }}
         <div class="grid">
           <div class="stat"><div class="stat-label">Words</div><div class="stat-value">{{ word_count }}</div></div>
           <div class="stat"><div class="stat-label">Characters</div><div class="stat-value">{{ char_count }}</div></div>
@@ -1038,11 +903,32 @@ def first_limit(text: str) -> str | None:
 
 @lru_cache(maxsize=None)
 def cached_read_text(path_label: str) -> str:
-    return Path(path_label).read_text(encoding="utf-8")
+    path = Path(path_label)
+    if is_dataless(path):
+        return dataless_placeholder(path)
+    return path.read_text(encoding="utf-8")
 
 
 def read_text(path: Path) -> str:
     return cached_read_text(str(path))
+
+
+def is_dataless(path: Path) -> bool:
+    try:
+        return bool(getattr(path.stat(), "st_flags", 0) & UF_DATALESS)
+    except OSError:
+        return False
+
+
+def dataless_placeholder(path: Path) -> str:
+    return "\n".join(
+        [
+            "# Draft Temporarily Unavailable",
+            "",
+            f"`{relative_to_root(path)}` is currently a macOS dataless placeholder.",
+            "Open the markdown file locally to hydrate it, then rerun the renderer for full draft text.",
+        ]
+    )
 
 
 @lru_cache(maxsize=None)
@@ -1190,6 +1076,7 @@ def render_draft_page(draft_path: Path) -> Path:
         draft_html=render_md(draft_text),
         reference_html=context["reference_html"],
         synced_source_html=context["synced_source_html"],
+        application_status=school_application_status_by_slug().get(context.get("school_slug")),
     )
     output_path.write_text(html_text, encoding="utf-8")
     return output_path
@@ -1260,6 +1147,7 @@ def build_index(drafts: list[Path], school_page_slugs: set[str] | None = None) -
     primary_entries: list[dict[str, object]] = []
     secondary_portals = secondary_portals_by_slug()
     completion_statuses = school_completion_status_by_slug()
+    application_statuses = school_application_status_by_slug()
     for draft_path in drafts:
         context = companion_context(draft_path)
         group_name = context["school"] or "Primary Essays"
@@ -1286,6 +1174,7 @@ def build_index(drafts: list[Path], school_page_slugs: set[str] | None = None) -
                 "essay_count": len(entries_for_school),
                 "secondary_portal": secondary_portals.get(slug),
                 "completion_status": completion_statuses.get(slug),
+                "application_status": application_statuses.get(slug),
             }
         )
     schools.sort(key=lambda school: school["name"].lower())
@@ -1307,6 +1196,7 @@ def build_index(drafts: list[Path], school_page_slugs: set[str] | None = None) -
         progress=progress,
     )
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+    (OUTPUT_ROOT / "index.html").write_text(index_html, encoding="utf-8")
     (OUTPUT_ROOT / "essays.html").write_text(index_html, encoding="utf-8")
 
 
@@ -1314,7 +1204,7 @@ def school_metadata_by_name() -> dict[str, dict]:
     global _SCHOOL_METADATA
     if _SCHOOL_METADATA is None:
         if SCHOOLS_JSON.exists():
-            schools = json.loads(SCHOOLS_JSON.read_text(encoding="utf-8"))
+            schools = all_school_metadata()
             _SCHOOL_METADATA = {school["name"]: school for school in schools}
         else:
             _SCHOOL_METADATA = {}
@@ -1324,7 +1214,14 @@ def school_metadata_by_name() -> dict[str, dict]:
 def all_school_metadata() -> list[dict]:
     if not SCHOOLS_JSON.exists():
         return []
-    return json.loads(SCHOOLS_JSON.read_text(encoding="utf-8"))
+    statuses, references = load_chance_inputs(ROOT)
+    schools = []
+    for school in json.loads(SCHOOLS_JSON.read_text(encoding="utf-8")):
+        slug = school["slug"]
+        school = apply_application_chance(school, statuses.get(slug), references.get(slug))
+        school["chance_display"] = chance_display(school)
+        schools.append(school)
+    return schools
 
 
 def school_metadata_by_slug() -> dict[str, dict]:
@@ -1379,10 +1276,24 @@ def school_display_name(name: str) -> str:
     school = school_metadata_by_name().get(name)
     if not school:
         return name
-    percent = school.get("estimated_admit_chance_percent")
-    if percent is None:
-        return name
-    return f"{name} - ~{percent}%"
+    return f"{name} - {chance_display(school)}"
+
+
+@lru_cache(maxsize=1)
+def school_application_status_by_slug() -> dict[str, dict]:
+    if not SCHOOL_APPLICATION_STATUS_JSON.exists():
+        return {}
+    records = json.loads(SCHOOL_APPLICATION_STATUS_JSON.read_text(encoding="utf-8"))
+    labels = {"interviewed": "Interviewed", "rejected": "Rejected"}
+    statuses = {}
+    for slug, record in records.items():
+        status = record["status"]
+        if status not in labels:
+            raise ValueError(f"Unsupported application status for {slug}: {status}")
+        event_date = record.get("interviewed_on") if status == "interviewed" else record.get("rejected_on")
+        date_label = date.fromisoformat(event_date).strftime("%B %d, %Y").replace(" 0", " ") if event_date else None
+        statuses[slug] = {**record, "label": labels[status], "event_date": event_date, "date_label": date_label}
+    return statuses
 
 
 def shared_group_title_for_draft(draft_path: Path) -> str | None:
@@ -1413,6 +1324,7 @@ def build_school_pages(
     contributions_by_slug = school_major_contributions_by_slug()
     secondary_portals = secondary_portals_by_slug()
     completion_statuses = school_completion_status_by_slug()
+    application_statuses = school_application_status_by_slug()
     for slug, entries in school_entries.items():
         if only_slugs is not None and slug not in only_slugs:
             continue
@@ -1430,6 +1342,7 @@ def build_school_pages(
             major_contribution=contributions_by_slug.get(slug),
             secondary_portal=secondary_portals.get(slug),
             completion_status=completion_statuses.get(slug),
+            application_status=application_statuses.get(slug),
             entries=[
                 {
                     **entry,
@@ -1445,31 +1358,15 @@ def build_school_pages(
         page_path.write_text(page_html, encoding="utf-8")
 
 
-def build_home_page() -> None:
-    OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
-    (OUTPUT_ROOT / "index.html").write_text(HOME_TEMPLATE.render(), encoding="utf-8")
-
-
-def copy_public_asset(source: Path, destination: Path) -> None:
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    temp_destination = destination.with_name(f".{destination.name}.tmp")
-    shutil.copy2(source, temp_destination)
-    os.replace(temp_destination, destination)
-
-
-def copy_public_assets() -> None:
-    resume_source = ROOT / "Resume" / "Resume.pdf"
-    if resume_source.exists():
-        copy_public_asset(resume_source, OUTPUT_ROOT / "Resume" / "Resume.pdf")
-
-    mcat_source = ROOT / "MCAT Score.pdf"
-    if mcat_source.exists():
-        copy_public_asset(mcat_source, OUTPUT_ROOT / "MCAT Score.pdf")
-
-    medicine_logo_source = ROOT / "download-caduceus-black-medical-symbol-silhouette-png-704081694709769t2p1dqthbh.png"
-    if medicine_logo_source.exists():
-        copy_public_asset(medicine_logo_source, OUTPUT_ROOT / "medicine-logo.png")
-
+def write_site_support_files() -> None:
+    # Remove copies published by the retired recommendation landing page.
+    for relative in ("Resume/Resume.pdf", "MCAT Score.pdf", "medicine-logo.png"):
+        legacy_asset = OUTPUT_ROOT / relative
+        if legacy_asset.is_file():
+            legacy_asset.unlink()
+    resume_directory = OUTPUT_ROOT / "Resume"
+    if resume_directory.is_dir() and not any(resume_directory.iterdir()):
+        resume_directory.rmdir()
     robots_text = "\n".join(
         [
             "User-agent: *",
@@ -1521,15 +1418,14 @@ def main() -> None:
     rendered = [(draft, render_draft_page(draft)) for draft in drafts]
     school_page_slugs = None if full_build else school_slugs_for_drafts(drafts)
     build_index(all_drafts, school_page_slugs=school_page_slugs)
-    build_home_page()
-    copy_public_assets()
+    write_site_support_files()
     if full_build:
         print(f"Rendered {len(rendered)} review page(s) to {OUTPUT_ROOT}")
     else:
         school_count = len(school_page_slugs or set())
         print(
             f"Rendered {len(rendered)} targeted review page(s), "
-            f"updated {school_count} school dashboard(s), and refreshed review/essays.html."
+            f"updated {school_count} school dashboard(s), and refreshed review/index.html and review/essays.html."
         )
 
 
