@@ -31,7 +31,7 @@ This pass used the local cached `2027` MSAR dataset in [`data/msar/2027`](</User
 - `Western Michigan` was removed because its secondary explicitly asks about your connection to Southwest Michigan, which makes it a poor “chance-improving” add unless you have a real tie.
 - `Nova Southeastern MD` was added as the cleaner replacement because it stays under the GPA cap, avoids the same kind of regional-tie prompt burden, and remains mission-compatible with your service and research profile.
 - Current active list size: `34`
-- Active school generator source of truth: [`scripts/active_school_packets.py`](</Users/jinko/Desktop/Med School Applications/scripts/active_school_packets.py>)
+- The historical scaffolding generator has been retired; `data/schools.json` is the current source of truth.
 - Active school dataset: [`data/schools.json`](</Users/jinko/Desktop/Med School Applications/data/schools.json>)
 - Updated workbook: [`med_school_list_md.xlsx`](</Users/jinko/Desktop/Med School Applications/med_school_list_md.xlsx>)
 

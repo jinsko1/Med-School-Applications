@@ -1,0 +1,16 @@
+/* Application-specific indicators; Hugo Book owns the layout and typography. */
+.review-status {
+  font-size: .875em;
+  white-space: nowrap;
+}
+.review-status-complete { color: #21713d; }
+.review-status-interviewed { color: #175d9a; }
+.review-status-rejected { color: #a52b2b; }
+/* Keep the school table inside the theme's horizontal scroller on phones. */
+@media screen and (max-width: 56rem) {
+  .book-page { width: 100%; min-width: 0; }
+}
+@media print {
+  .book-header, .review-tools { display: none; }
+  .markdown a::after { content: none; }
+}

@@ -1,3 +1,5 @@
 # Tulane University School of Medicine - Why Tulane Draft
 
-Write your current draft here.
+Tulane’s mission resonates with me because it reflects the way I hope to approach medicine: through research, clinical practice, and work with underserved communities. I study UTI virulence factors, specifically motility, and am very interested in pathogenesis. Through the DeBakey Scholars Program, I hope to continue conducting research while learning techniques and methods of thinking that will further my education as a future physician and contribute to Tulane’s environment of scientific inquiry.
+
+I also realize that quality medical care extends beyond biological factors and must consider socioeconomic factors, community resources, and lifestyle. As such, Tulane’s commitment to improving human health and fostering healthy communities aligns with my hope to continue research and work with underserved communities. Tulane’s student-run community clinics and services would give me early exposure to this work, allowing me to serve patients in the community.

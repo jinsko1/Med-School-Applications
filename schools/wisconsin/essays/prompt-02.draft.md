@@ -1,3 +1,7 @@
 # University of Wisconsin School of Medicine and Public Health - Competency 1 Draft
 
-Write your current draft here.
+As a pre-medical student, I have furthered my own medical education through self-directed learning. Students learn quite a bit from attending class, but this alone amounts to a knowledge base that is, broadly speaking, homogeneous. Everyone is learning the same thing; the knowledge base is not diverse. Reading outside of class allows me to pursue questions that are not assigned.
+
+Accordingly, I frequently read clinical trials and essays from evidence-based thinkers, though I still do not understand a substantial portion of what I read. This began with simple curiosity, but gradually became a habit of identifying what I do not know and going out of my way to rectify it. I have written about topics such as sham surgeries, drug classes, and surrogate endpoints, not because they were assigned, but—beyond the simple enjoyment of it—because I wanted to understand medicine beyond the classroom.
+
+Education, as I understand it, does not merely involve a lecturer passing information in regimented form. Rather, it is an active responsibility, a moral one, particularly as a physician. As the literature changes and standards of care shift, one must learn to be critical and keep up with one’s field. Being able to derive enjoyment from this process is a lifelong gift, a never-ending intellectual endeavor. As a future physician, I hope to preserve this habit of curiosity and, hence, perpetual growth.

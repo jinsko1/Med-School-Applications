@@ -1,0 +1,2 @@
+{{- $kind := .Get 0 -}}
+<span class="review-status review-status-{{ $kind }}"{{ if eq $kind "complete" }} aria-label="Secondary essays complete"{{ end }}>{{ if eq $kind "complete" }}&#10003; {{ end }}{{ .Get 1 }}</span>

@@ -41,7 +41,7 @@ This pass used the signed-in live `2027` MSAR portal on `May 30, 2026`, not the 
 ## Current Direction
 - Final active list size: `30`
 - Workbook: [`med_school_list_md.xlsx`](</Users/jinko/Desktop/Med School Applications/med_school_list_md.xlsx>)
-- Active school source: [`scripts/active_school_packets.py`](</Users/jinko/Desktop/Med School Applications/scripts/active_school_packets.py>)
+- The historical scaffolding generator has been retired; `data/schools.json` is the current active school source.
 - Active school data: [`data/schools.json`](</Users/jinko/Desktop/Med School Applications/data/schools.json>)
 
 This version is intentionally more conservative and is better aligned with the goal of turning your time and secondary effort into the highest practical chance of at least one MD acceptance.

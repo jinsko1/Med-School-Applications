@@ -1,0 +1,61 @@
+{
+  "source": "/Users/jinko/Documents/Zettlr/Misc/MedPersonalStatement.md",
+  "reported_on": "2026-12-01",
+  "imports": [
+    {"school": "Davis", "section": "Connection", "slug": "uc-davis", "prompt_index": 2},
+    {"school": "Davis", "section": "Activity Descriptions", "slug": "uc-davis", "prompt_index": 3},
+    {
+      "school": "Temple", "section": "Activities and Values", "slug": "temple", "prompt_index": 1,
+      "inferred_prompt": {"title": "Experiences and Values", "prompt": "Describe the experiences that have shaped your values and prepared you to care for others as a physician."},
+      "reason": "The supplied section discusses formative service experiences and values, not specific reasons for choosing Temple."
+    },
+    {"school": "Temple", "section": "Diversity and Unique", "slug": "temple", "prompt_index": 2},
+    {"school": "Temple", "section": "Campus Selection", "slug": "temple", "prompt_index": 3},
+    {"school": "Temple", "section": "Plans", "slug": "temple", "prompt_index": 4},
+    {"school": "Emory", "section": "Experiences", "slug": "emory", "prompt_index": 2},
+    {"school": "Emory", "section": "Why Emory", "slug": "emory", "prompt_index": 3},
+    {"school": "Wisconsin", "section": "Mission", "slug": "wisconsin", "prompt_index": 1},
+    {"school": "Wisconsin", "section": "Growth", "slug": "wisconsin", "prompt_index": 2, "reason": "Demonstrates the distinct competency of commitment to learning and growth through self-directed reading and writing."},
+    {"school": "Wisconsin", "section": "Challenge", "slug": "wisconsin", "prompt_index": 3, "reason": "Demonstrates resilience and adaptability, distinct from the learning-and-growth example in Competency 1."},
+    {"school": "MCW", "section": "Why MCW", "slug": "mcw", "prompt_index": 2},
+    {"school": "MCW", "section": "Adapt", "slug": "mcw", "prompt_index": 4},
+    {"school": "Albany", "section": "Describe Yourself", "slug": "albany", "prompt_index": 1},
+    {"school": "Albany", "section": "Community", "slug": "albany", "prompt_index": 6},
+    {"school": "Albany", "section": "Additional Info", "slug": "albany", "prompt_index": 7, "replace_shared": true, "reason": "The current shared fun-fact answer is not the applicant's supplied Albany-specific additional information."},
+    {
+      "school": "Drexel", "section": "Why Campus", "slug": "drexel", "prompt_index": 1,
+      "inferred_prompt": {"title": "Campus Interest", "prompt": "Explain your interest in the campus you selected and how its educational opportunities align with your goals."},
+      "reason": "The supplied essay explains the Philadelphia campus choice, not an application-year activities plan."
+    },
+    {"school": "Drexel", "section": "Fit", "slug": "drexel", "prompt_index": 2, "strip_leading_prompt": "Tell us about yourself and why you feel like you may be a good fit for Drexel University College of Medicine(Maximum characters 1500)"},
+    {"school": "Loyola", "section": "Religion", "slug": "loyola-stritch", "prompt_index": 1},
+    {"school": "Loyola", "section": "Life", "slug": "loyola-stritch", "prompt_index": 2, "replace_shared": true, "reason": "The current shared answer discusses future healthcare changes rather than the applicant's decision to pursue medicine."},
+    {"school": "Loyola", "section": "Feedback", "slug": "loyola-stritch", "prompt_index": 4, "replace_shared": true, "reason": "The current shared hospice challenge does not describe the professor's feedback disagreement supplied here."},
+    {
+      "school": "Loyola", "section": "Rigor", "slug": "loyola-stritch", "prompt_index": 5,
+      "inferred_prompt": {"title": "Academic Readiness and Managing Demands", "prompt": "How have your academic, research, and personal experiences prepared you for the rigor of medical education, and how do you manage competing demands and stress?"},
+      "reason": "The supplied essay addresses academic preparation, self-directed learning, time management and stress, not a non-academic conflict."
+    },
+    {"school": "Quinnipac", "section": "Interests", "slug": "quinnipiac-netter", "prompt_index": 2},
+    {"school": "Quinnipac", "section": "Diversity", "slug": "quinnipiac-netter", "prompt_index": 5},
+    {"school": "Tulane", "section": "Why Tulane", "slug": "tulane", "prompt_index": 1},
+    {"school": "Tulane", "section": "Reference", "slug": "tulane", "prompt_index": 3},
+    {"school": "UCR", "section": "School Fit", "slug": "uc-riverside", "prompt_index": 1},
+    {"school": "UCR", "section": "Values", "slug": "uc-riverside", "prompt_index": 2},
+    {"school": "CUSM", "section": "Critique", "slug": "cusm", "prompt_index": 2, "replace_shared": true, "reason": "The existing shared hospice challenge does not answer the request for criticism and the response to it."},
+    {
+      "school": "CUSM", "section": "Difficulty Collaborating", "slug": "cusm", "prompt_index": 3,
+      "inferred_prompt": {"title": "Collaboration and Adaptability", "prompt": "Describe a situation in which working with another person was challenging. How did you adapt and what did you learn?"},
+      "reason": "The supplied essay describes adapting care to a reluctant hospice client; it does not label that person as inherently difficult to get along with."
+    },
+    {"school": "CUSM", "section": "Integrity", "slug": "cusm", "prompt_index": 4},
+    {"school": "CUSM", "section": "Ten Years", "slug": "cusm", "prompt_index": 5, "replace_shared": true, "reason": "The shared answer predicts healthcare-system changes rather than describing the applicant's own future practice."},
+    {"school": "Roseman", "section": "Obstacles", "slug": "roseman", "prompt_index": 1, "replace_shared": true, "reason": "The short shared challenge core is not the supplied school-specific extended obstacles response.", "strip_leading_prompt": "Please describe any obstacles that you have encountered during your journey to a career in medicine and how you overcame them. (500 to 1000 words)"},
+    {"school": "Roseman", "section": "Social Determinants of Health", "slug": "roseman", "prompt_index": 2, "replace_shared": true, "reason": "The short shared service core is not the supplied extended Roseman response."},
+    {"school": "Roseman", "section": "Different Culture", "slug": "roseman", "prompt_index": 3},
+    {"school": "Hackensack", "section": "Why Hackensack", "slug": "hackensack-meridian", "prompt_index": 1, "strip_leading_prompt": "Why are you interested in attending the Hackensack Meridian School of Medicine?"},
+    {"school": "Hackensack", "section": "Pertinent Experiences", "slug": "hackensack-meridian", "prompt_index": 3, "strip_leading_prompt": "Describe your experience with the field of medicine (or a related field) that has prepared you for advanced study in this area. Specifically, how have your life experiences prepared you to pursue a degree in medicine, including: coursework, clinical work, experiences in overcoming adversity, work opportunity, volunteer activities, and/or research experiences?"},
+    {"school": "Belmont", "section": "Mission", "slug": "belmont-frist", "prompt_index": 1},
+    {"school": "Belmont", "section": "Christ", "slug": "belmont-frist", "prompt_index": 2}
+  ]
+}

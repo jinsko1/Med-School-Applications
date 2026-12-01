@@ -1,14 +1,22 @@
 # Med School Applications Workspace
 
-This repository was generated on 2026-05-30 to support your VS Code + Codex workflow for the 2027 AMCAS cycle.
+Markdown essays and application records for the 2027 AMCAS cycle, presented through Hugo Book.
 
 ## What This Repo Does
 - Normalizes your active school list into a reusable local dataset
-- Creates primary essay planning files
+- Keeps primary and secondary essay drafts in their original Markdown files
 - Links functionally similar essay drafts through `essays/shared-drafts/`
-- Renders clean HTML review pages from Markdown drafts
+- Renders the application notebook with the minimally customized Hugo Book theme
 
 ## Quick Start
+Install [Hugo](https://gohugo.io/installation/) (tested with `0.170.1`). On macOS:
+
+```bash
+brew install hugo
+```
+
+Python 3.11+ and Hugo are the only build requirements. There is no Python package installation, Node toolchain, or runtime server dependency for the published site.
+
 1. Draft primary materials in `essays/primary/`.
 2. Write actual essay drafts in `*.draft.md`. Some are linked to shared source drafts in `essays/shared-drafts/`.
 3. Refresh shared essay links after school-list or prompt changes with:
@@ -23,11 +31,19 @@ python3 scripts/sync_shared_essay_drafts.py
 python3 scripts/enrich_school_metadata.py
 ```
 
-5. Render polished review pages from your markdown drafts with:
+5. Build the Hugo Book review site from your existing Markdown drafts:
 
 ```bash
 python3 scripts/render_review_site.py
 ```
+
+For live browser preview while editing the original drafts:
+
+```bash
+python3 scripts/render_review_site.py --serve
+```
+
+Open `http://localhost:1313/`. Stop with `Ctrl+C`. In VS Code, the equivalent tasks are **Review: Build** and **Review: Live Preview**. Use the local server rather than opening HTML through `file://`.
 
 For a faster targeted rebuild after editing one school, use:
 
@@ -41,13 +57,20 @@ You can also target a single draft:
 python3 scripts/render_review_site.py schools/wake-forest/essays/prompt-05.draft.md
 ```
 
-Targeted rendering updates the matching essay page(s), any affected school dashboard(s), and the essay review homepage at `review/index.html` without regenerating every essay page. `review/essays.html` remains available for existing links.
+Targeted rendering refreshes the selected drafts and every linked shared-source recipient. Unchanged generated Markdown and published files are not rewritten. Hugo then assembles the site quickly using its shared theme assets. The original essay URLs and `essays.html` entry point remain available.
 
-9. Refresh PubMed-based school research paper blurbs when needed with:
+6. Refresh PubMed-based school research paper blurbs when needed:
 
 ```bash
 python3 scripts/fetch_school_research_papers.py
 ```
+
+The theme/configuration live in `site/`; generated Hugo content and caches live in `.review-build/`; local HTML lives in `review/`. Never edit the generated copies. See `docs/process/review-workflow.md` and `site/THEME.md`.
+
+## Published Website
+The website at **https://recs.jinsko.com/** opens directly to Hugo Book's essay overview. `.github/workflows/deploy-hugo-site.yml` builds and deploys only `.review-build/public/` after relevant changes are pushed to `main`. It does not publish old HTML exports or source PDFs.
+
+The former recommendation landing page, one-time workspace generator, unused renderer packages/environment, and decorative images are retired. Application documents, interview preparation, school-list utilities, MSAR data, and archived application work are retained as source/reference material, not published website content.
 
 ## Important Notes
 - Prompt sets in this repo use the latest public sources I could verify on 2026-05-30. Some schools are using 2024 Admit.org archives; a smaller number use newer 2025-2026 prompts from alternate public advising sources where Admit.org did not expose the full prompt text.

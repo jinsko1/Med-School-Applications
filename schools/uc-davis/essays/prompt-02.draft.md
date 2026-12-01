@@ -1,5 +1,3 @@
 # UC Davis School of Medicine - Regional Connection Draft
 
-_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_
-
-Write your current draft here.
+During my undergraduate education, I endevoured to volunteer among, most importantly, the senior community and the incarcerated youth in San Luis Obispo.

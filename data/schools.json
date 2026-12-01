@@ -26,7 +26,14 @@
         "themes": [
           "community"
         ],
-        "text": "Do you have a connection to Northern or Central California?"
+        "text": "Do you have a connection to Northern or Central California?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Davis / Connection",
+          "heading_line": 1026,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "UC Davis-Relevant Activities",
@@ -36,7 +43,14 @@
           "clinical",
           "mission-fit"
         ],
-        "text": "Please list the activities you would like to be considered in your application to UC Davis. The secondary activities may be used to highlight your experiences specifically relevant for UC Davis. Please only list three. Briefly describe each activity and its significance. How did it prepare you for a medical career?"
+        "text": "Please list the activities you would like to be considered in your application to UC Davis. The secondary activities may be used to highlight your experiences specifically relevant for UC Davis. Please only list three. Briefly describe each activity and its significance. How did it prepare you for a medical career?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Davis / Activity Descriptions",
+          "heading_line": 1029,
+          "imported_on": "2026-12-01"
+        }
       }
     ],
     "why_school_fact": "UC Davis highlights a network of 11 student-run clinics serving regional primary-care needs, which gives you a concrete bridge from Hospice SLO, Restorative Partners, and Cal Poly student-health work to Northern/Central California service.",
@@ -161,12 +175,29 @@
     "notes": "Campus-specific prompt means your selected program location should shape the school-fit draft.",
     "prompts": [
       {
-        "title": "Why Temple",
-        "limit": "2000 characters",
+        "title": "Experiences and Values",
+        "limit": "Not provided for inferred prompt",
         "themes": [
           "why-school"
         ],
-        "text": "What is the nature of your interest in the Lewis Katz School of Medicine?"
+        "text": "Describe the experiences that have shaped your values and prepared you to care for others as a physician.",
+        "previous_prompt": {
+          "title": "Why Temple",
+          "limit": "2000 characters",
+          "themes": [
+            "why-school"
+          ],
+          "text": "What is the nature of your interest in the Lewis Katz School of Medicine?"
+        },
+        "prompt_inferred": true,
+        "prompt_source": "Inferred from applicant-supplied essay; not verified portal wording.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Temple / Activities and Values",
+          "heading_line": 787,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "What Makes You Unique",
@@ -175,7 +206,14 @@
           "diversity-equity",
           "challenge"
         ],
-        "text": "Describe what makes you unique as an applicant, an obstacle that you had to overcome, or how you will contribute to the Katz community."
+        "text": "Describe what makes you unique as an applicant, an obstacle that you had to overcome, or how you will contribute to the Katz community.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Temple / Diversity and Unique",
+          "heading_line": 802,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Campus Interest",
@@ -183,7 +221,14 @@
         "themes": [
           "why-school"
         ],
-        "text": "Tell us about your special interest in the campus you selected."
+        "text": "Tell us about your special interest in the campus you selected.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Temple / Campus Selection",
+          "heading_line": 779,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Current Year Plans",
@@ -191,7 +236,14 @@
         "themes": [
           "gap-year"
         ],
-        "text": "What are your plans for the current year?"
+        "text": "What are your plans for the current year?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Temple / Plans",
+          "heading_line": 814,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "COVID Impact",
@@ -241,7 +293,14 @@
         "themes": [
           "clinical"
         ],
-        "text": "Briefly describe your health-related experiences. Be sure to include important experiences that are in your AMCAS application, as well as any recent experiences."
+        "text": "Briefly describe your health-related experiences. Be sure to include important experiences that are in your AMCAS application, as well as any recent experiences.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Emory / Experiences",
+          "heading_line": 1069,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Why Emory",
@@ -249,7 +308,14 @@
         "themes": [
           "why-school"
         ],
-        "text": "Briefly describe your interest in Emory and the Emory degree program you have selected."
+        "text": "Briefly describe your interest in Emory and the Emory degree program you have selected.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Emory / Why Emory",
+          "heading_line": 1080,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Service to Underserved Communities",
@@ -434,7 +500,14 @@
           "mission-fit",
           "why-school"
         ],
-        "text": "The Admissions Committee is committed to holistic, mission-aligned evaluation of all applicants. Review our institution\u2019s mission. Using specific examples, discuss how and why you believe you are a good fit for the University of Wisconsin School of Medicine and Public Health."
+        "text": "The Admissions Committee is committed to holistic, mission-aligned evaluation of all applicants. Review our institution\u2019s mission. Using specific examples, discuss how and why you believe you are a good fit for the University of Wisconsin School of Medicine and Public Health.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Wisconsin / Mission",
+          "heading_line": 940,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Competency 1",
@@ -442,7 +515,14 @@
         "themes": [
           "values"
         ],
-        "text": "Choose one of the professional competencies that has been a point of pride or emphasis on your path to medical school. Using specific examples, describe how you have demonstrated it in your experiences to date."
+        "text": "Choose one of the professional competencies that has been a point of pride or emphasis on your path to medical school. Using specific examples, describe how you have demonstrated it in your experiences to date.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Wisconsin / Growth",
+          "heading_line": 951,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Competency 2",
@@ -450,7 +530,14 @@
         "themes": [
           "values"
         ],
-        "text": "Choose a different professional competency that has been another point of pride or emphasis. Using specific examples, describe how you have demonstrated this one in your experiences to date."
+        "text": "Choose a different professional competency that has been another point of pride or emphasis. Using specific examples, describe how you have demonstrated this one in your experiences to date.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Wisconsin / Challenge",
+          "heading_line": 958,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Health Equity Issue",
@@ -532,7 +619,14 @@
         "themes": [
           "why-school"
         ],
-        "text": "How will MCW uniquely prepare you for your future goals?"
+        "text": "How will MCW uniquely prepare you for your future goals?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "MCW / Why MCW",
+          "heading_line": 327,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Decision You Regret",
@@ -550,7 +644,14 @@
           "community",
           "mission-fit"
         ],
-        "text": "MCW is committed to its missions of community engagement and improving health for all. MCW medical students play an important role in advancing these missions by working with and within various communities throughout Wisconsin which requires adaptability and a willingness to learn from new experiences. Describe a time where you entered a new environment or situation, how you adapted, what you learned, and how that experience helped you grow in your ability to serve others and contribute to MCW\u2019s missions during your education."
+        "text": "MCW is committed to its missions of community engagement and improving health for all. MCW medical students play an important role in advancing these missions by working with and within various communities throughout Wisconsin which requires adaptability and a willingness to learn from new experiences. Describe a time where you entered a new environment or situation, how you adapted, what you learned, and how that experience helped you grow in your ability to serve others and contribute to MCW\u2019s missions during your education.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "MCW / Adapt",
+          "heading_line": 341,
+          "imported_on": "2026-12-01"
+        }
       }
     ],
     "why_school_fact": "MCW has three Wisconsin campuses, including Milwaukee, Green Bay, and Central Wisconsin, allowing a why-school essay to connect campus choice with urban, regional, or community-facing medicine.",
@@ -752,7 +853,14 @@
           "community",
           "values"
         ],
-        "text": "Describe yourself."
+        "text": "Describe yourself.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Albany / Describe Yourself",
+          "heading_line": 504,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Academic Inconsistencies",
@@ -794,7 +902,14 @@
         "themes": [
           "community"
         ],
-        "text": "Tell us about a community with which you identify and how you are involved with it."
+        "text": "Tell us about a community with which you identify and how you are involved with it.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Albany / Community",
+          "heading_line": 525,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Anything Else",
@@ -802,7 +917,14 @@
         "themes": [
           "additional-info"
         ],
-        "text": "Is there anything else you would like the admissions committee to know when reviewing your application? If so, please use the space provided."
+        "text": "Is there anything else you would like the admissions committee to know when reviewing your application? If so, please use the space provided.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Albany / Additional Info",
+          "heading_line": 530,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Most Meaningful Activity Impact",
@@ -840,14 +962,33 @@
     "notes": "Compact prompt set with direct overlap across why-school, current-year, and context essays.",
     "prompts": [
       {
-        "title": "Current and Recent Activities",
-        "limit": "2000 characters",
+        "title": "Campus Interest",
+        "limit": "Not provided for inferred prompt",
         "themes": [
           "gap-year",
           "clinical",
           "service"
         ],
-        "text": "Please discuss all of your current and recent activities and engagements that have prepared you for medical school. Please be sure to include any traditional and/or non-traditional clinical exposures and volunteering experiences that you have done that are not already included in your application."
+        "text": "Explain your interest in the campus you selected and how its educational opportunities align with your goals.",
+        "previous_prompt": {
+          "title": "Current and Recent Activities",
+          "limit": "2000 characters",
+          "themes": [
+            "gap-year",
+            "clinical",
+            "service"
+          ],
+          "text": "Please discuss all of your current and recent activities and engagements that have prepared you for medical school. Please be sure to include any traditional and/or non-traditional clinical exposures and volunteering experiences that you have done that are not already included in your application."
+        },
+        "prompt_inferred": true,
+        "prompt_source": "Inferred from applicant-supplied essay; not verified portal wording.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Drexel / Why Campus",
+          "heading_line": 834,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Why Drexel and Mission Fit",
@@ -856,7 +997,14 @@
           "why-school",
           "mission-fit"
         ],
-        "text": "Why are you interested in Drexel? Please also explain how you meet various elements of our mission - compassionate care, diversity, spirited inquiry, collaboration, and opportunity."
+        "text": "Why are you interested in Drexel? Please also explain how you meet various elements of our mission - compassionate care, diversity, spirited inquiry, collaboration, and opportunity.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Drexel / Fit",
+          "heading_line": 825,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Extenuating Circumstances",
@@ -961,7 +1109,14 @@
           "why-school",
           "mission-fit"
         ],
-        "text": "As you consider Loyola University Chicago Stritch School of Medicine, please tell us what resonates with you regarding our mission as a Jesuit, Catholic medical school? Consider also what you may be curious about regarding our institutional mission and identity."
+        "text": "As you consider Loyola University Chicago Stritch School of Medicine, please tell us what resonates with you regarding our mission as a Jesuit, Catholic medical school? Consider also what you may be curious about regarding our institutional mission and identity.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Loyola / Religion",
+          "heading_line": 842,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Why Medicine",
@@ -970,7 +1125,14 @@
           "future-goals",
           "clinical"
         ],
-        "text": "Considering all that you could do with your life, how have you discerned your decision to become a physician? What is particular to the practice of medicine and the vocation of a physician that draws you to apply to medical school versus another helping/caring profession? What experiences, conversations, and encounters have informed your decision to apply?"
+        "text": "Considering all that you could do with your life, how have you discerned your decision to become a physician? What is particular to the practice of medicine and the vocation of a physician that draws you to apply to medical school versus another helping/caring profession? What experiences, conversations, and encounters have informed your decision to apply?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Loyola / Life",
+          "heading_line": 853,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Social Justice and Under-Resourced Communities",
@@ -988,15 +1150,39 @@
           "challenge",
           "values"
         ],
-        "text": "Describe a time you received feedback about your performance and disagreed with the feedback. What did you disagree with? How did you handle it?"
+        "text": "Describe a time you received feedback about your performance and disagreed with the feedback. What did you disagree with? How did you handle it?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Loyola / Feedback",
+          "heading_line": 879,
+          "imported_on": "2026-12-01"
+        }
       },
       {
-        "title": "Non-Academic Challenge or Conflict",
-        "limit": "500 words",
+        "title": "Academic Readiness and Managing Demands",
+        "limit": "Not provided for inferred prompt",
         "themes": [
           "challenge"
         ],
-        "text": "Describe a non-academic personal/professional challenge or conflict that you have experienced. Explain what skills, resources and/or strategies you employed to resolve the problem."
+        "text": "How have your academic, research, and personal experiences prepared you for the rigor of medical education, and how do you manage competing demands and stress?",
+        "previous_prompt": {
+          "title": "Non-Academic Challenge or Conflict",
+          "limit": "500 words",
+          "themes": [
+            "challenge"
+          ],
+          "text": "Describe a non-academic personal/professional challenge or conflict that you have experienced. Explain what skills, resources and/or strategies you employed to resolve the problem."
+        },
+        "prompt_inferred": true,
+        "prompt_source": "Inferred from applicant-supplied essay; not verified portal wording.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Loyola / Rigor",
+          "heading_line": 893,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Updates and Context",
@@ -1072,7 +1258,14 @@
         "themes": [
           "future-goals"
         ],
-        "text": "Although your interests may change, how do you currently envision your specialty interests and future career in medicine and why?"
+        "text": "Although your interests may change, how do you currently envision your specialty interests and future career in medicine and why?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Quinnipac / Interests",
+          "heading_line": 979,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Lived Experiences and Patient Care",
@@ -1097,7 +1290,14 @@
           "service",
           "diversity-equity"
         ],
-        "text": "At Netter SOM, we value service to each other and others in the community. Please share how you have made efforts to work with people from a different background than you. What did you learn from these efforts?"
+        "text": "At Netter SOM, we value service to each other and others in the community. Please share how you have made efforts to work with people from a different background than you. What did you learn from these efforts?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Quinnipac / Diversity",
+          "heading_line": 1009,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Withdrawals or Breaks",
@@ -1140,7 +1340,14 @@
           "why-school",
           "mission-fit"
         ],
-        "text": "Tulane University School of Medicine\u2019s mission statement states: We improve human health and foster healthy communities through discovery and translation of the best science into clinical practice and education; to deliver the highest quality patient care and prepare the next generation of distinguished clinical and scientific leaders. Briefly describe how this statement resonates with your desire to attend Tulane University School of Medicine."
+        "text": "Tulane University School of Medicine\u2019s mission statement states: We improve human health and foster healthy communities through discovery and translation of the best science into clinical practice and education; to deliver the highest quality patient care and prepare the next generation of distinguished clinical and scientific leaders. Briefly describe how this statement resonates with your desire to attend Tulane University School of Medicine.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Tulane / Why Tulane",
+          "heading_line": 385,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "New Orleans Health Disparities",
@@ -1157,7 +1364,14 @@
         "themes": [
           "values"
         ],
-        "text": "Who knows you best and how would they describe you?"
+        "text": "Who knows you best and how would they describe you?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Tulane / Reference",
+          "heading_line": 396,
+          "imported_on": "2026-12-01"
+        }
       }
     ],
     "why_school_fact": "Tulane's New Orleans context makes community health, disaster/public-health awareness, and local health disparities unusually central to secondary essays.",
@@ -1424,7 +1638,14 @@
           "mission-fit",
           "service"
         ],
-        "text": "The mission of the UCR School of Medicine is to improve the health of the people of California and, especially, to serve Inland Southern California by training a diverse workforce of physicians and by developing innovative research and health care delivery programs that will improve the health of the medically underserved in the region and become models to be emulated throughout the state and nation. What experiences, skills, and abilities will you bring to the class to fulfill this mission?"
+        "text": "The mission of the UCR School of Medicine is to improve the health of the people of California and, especially, to serve Inland Southern California by training a diverse workforce of physicians and by developing innovative research and health care delivery programs that will improve the health of the medically underserved in the region and become models to be emulated throughout the state and nation. What experiences, skills, and abilities will you bring to the class to fulfill this mission?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "UCR / School Fit",
+          "heading_line": 707,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "School Value in Practice",
@@ -1432,7 +1653,14 @@
         "themes": [
           "values"
         ],
-        "text": "The values of the UCR SOM are integrity, innovation, inclusion, excellence, accountability and respect. Please choose one of the values and tell us how you have personally experienced it or have seen it emulated in a clinical setting."
+        "text": "The values of the UCR SOM are integrity, innovation, inclusion, excellence, accountability and respect. Please choose one of the values and tell us how you have personally experienced it or have seen it emulated in a clinical setting.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "UCR / Values",
+          "heading_line": 714,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Future Healthcare Setting",
@@ -1499,16 +1727,41 @@
           "challenge",
           "values"
         ],
-        "text": "Describe the last time you were criticized by a peer or supervisor. How did you handle it?"
+        "text": "Describe the last time you were criticized by a peer or supervisor. How did you handle it?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "CUSM / Critique",
+          "heading_line": 1149,
+          "imported_on": "2026-12-01"
+        }
       },
       {
-        "title": "Working with a Difficult Person",
-        "limit": "150 words",
+        "title": "Collaboration and Adaptability",
+        "limit": "Not provided for inferred prompt",
         "themes": [
           "teamwork",
           "challenge"
         ],
-        "text": "Give an example of when you had to work with someone who was difficult to get along with. Why was this person difficult? How did you handle that person?"
+        "text": "Describe a situation in which working with another person was challenging. How did you adapt and what did you learn?",
+        "previous_prompt": {
+          "title": "Working with a Difficult Person",
+          "limit": "150 words",
+          "themes": [
+            "teamwork",
+            "challenge"
+          ],
+          "text": "Give an example of when you had to work with someone who was difficult to get along with. Why was this person difficult? How did you handle that person?"
+        },
+        "prompt_inferred": true,
+        "prompt_source": "Inferred from applicant-supplied essay; not verified portal wording.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "CUSM / Difficulty Collaborating",
+          "heading_line": 1156,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Integrity",
@@ -1516,7 +1769,14 @@
         "themes": [
           "values"
         ],
-        "text": "What would be the best example that shows you are a person of integrity?"
+        "text": "What would be the best example that shows you are a person of integrity?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "CUSM / Integrity",
+          "heading_line": 1163,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Ten Years from Now",
@@ -1524,7 +1784,14 @@
         "themes": [
           "future-goals"
         ],
-        "text": "If given the opportunity to attend medical school, where would you see yourself in ten years?"
+        "text": "If given the opportunity to attend medical school, where would you see yourself in ten years?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "CUSM / Ten Years",
+          "heading_line": 1170,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Underloaded Terms Explanation",
@@ -1715,7 +1982,14 @@
         "themes": [
           "challenge"
         ],
-        "text": "Please describe any obstacles that you have encountered during your journey to a career in medicine and how you overcame them."
+        "text": "Please describe any obstacles that you have encountered during your journey to a career in medicine and how you overcame them.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Roseman / Obstacles",
+          "heading_line": 1178,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Social Determinants of Health in Future Practice",
@@ -1724,7 +1998,14 @@
           "service",
           "diversity-equity"
         ],
-        "text": "RUCOM recognizes the importance of Social Determinants of Health as key drivers of healthcare outcomes, including those in Nevada. As a future physician, how would you seek to address these Social Determinants of Health in your future practice?"
+        "text": "RUCOM recognizes the importance of Social Determinants of Health as key drivers of healthcare outcomes, including those in Nevada. As a future physician, how would you seek to address these Social Determinants of Health in your future practice?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Roseman / Social Determinants of Health",
+          "heading_line": 1195,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Cross-Cultural Interaction",
@@ -1733,7 +2014,14 @@
           "diversity-equity",
           "community"
         ],
-        "text": "Describe your interactions with someone from a different cultural background or life experience and what you learned from that interaction."
+        "text": "Describe your interactions with someone from a different cultural background or life experience and what you learned from that interaction.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Roseman / Different Culture",
+          "heading_line": 1211,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Gap Time Explanation",
@@ -1783,7 +2071,14 @@
         "themes": [
           "why-school"
         ],
-        "text": "Why are you interested in attending the Hackensack Meridian School of Medicine?"
+        "text": "Why are you interested in attending the Hackensack Meridian School of Medicine?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Hackensack / Why Hackensack",
+          "heading_line": 1096,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Engaging with Difference",
@@ -1802,7 +2097,14 @@
           "future-goals",
           "research"
         ],
-        "text": "Describe your experience with the field of medicine (or a related field) that has prepared you for advanced study in this area. Specifically, how have your life experiences prepared you to pursue a degree in medicine, including: coursework, clinical work, experiences in overcoming adversity, work opportunity, volunteer activities, and/or research experiences?"
+        "text": "Describe your experience with the field of medicine (or a related field) that has prepared you for advanced study in this area. Specifically, how have your life experiences prepared you to pursue a degree in medicine, including: coursework, clinical work, experiences in overcoming adversity, work opportunity, volunteer activities, and/or research experiences?",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Hackensack / Pertinent Experiences",
+          "heading_line": 1126,
+          "imported_on": "2026-12-01"
+        }
       }
     ],
     "why_school_fact": "Hackensack Meridian's Human Dimension course pairs students with families in the community across multiple years, making longitudinal community partnership a signature fit detail.",
@@ -1837,7 +2139,14 @@
           "values",
           "mission-fit"
         ],
-        "text": "At FCoM, our mission, vision, and values shape our purpose, set our aspirations, and inform our decisions. Please select which value you find most energizing and why. Discuss how this value has impacted your life. Values: We love learning, Lead by serving, Live with integrity, Heal together in humility, and Welcome difference."
+        "text": "At FCoM, our mission, vision, and values shape our purpose, set our aspirations, and inform our decisions. Please select which value you find most energizing and why. Discuss how this value has impacted your life. Values: We love learning, Lead by serving, Live with integrity, Heal together in humility, and Welcome difference.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Belmont / Mission",
+          "heading_line": 906,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Spiritual Experiences, Faith, or Personal Beliefs",
@@ -1846,7 +2155,14 @@
           "values",
           "future-goals"
         ],
-        "text": "Our curriculum centers around a whole-person approach to healing in a community of service-learning, inspired by the love and grace of Christ. Discuss how your spiritual experiences, faith, or personal beliefs have influenced your life and your decision to pursue medicine as a career."
+        "text": "Our curriculum centers around a whole-person approach to healing in a community of service-learning, inspired by the love and grace of Christ. Discuss how your spiritual experiences, faith, or personal beliefs have influenced your life and your decision to pursue medicine as a career.",
+        "response_import": {
+          "source": "MedPersonalStatement.md",
+          "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+          "section": "Belmont / Christ",
+          "heading_line": 915,
+          "imported_on": "2026-12-01"
+        }
       },
       {
         "title": "Embracing Ambiguity in a New Community",

@@ -1,1 +1,13 @@
-../../../essays/shared-drafts/future-goals.draft.md
+# Loyola University Chicago Stritch School of Medicine - Why Medicine Draft
+
+My decision to pursue medicine as a career did not arise from a single revelation, but rather, it was the gradual accumulation of experiences in childhood, study, research, and service.
+
+My earliest impressions of care came from my mother, who took care of my grandmother with diabetes. Mother worked as a teacher at the local middle school and did not have much time to spare, but still prepared Grandmother’s meals and adjusted the rhythms of the household regardless. As a child, I failed to understand the illness in any biological sense, but do remember being imbued with a vague sense of how illness rearranged the home. Long before any pathophysiological understanding, I saw how disease manifested socially.
+
+This early impression was later transfigured into curiosity. In middle school, I remember reading _Medical Detectives_ by Berton Roueché and being delighted by the elegance of how the cases were solved, a tier above the Sherlock Holmes novels I had come to love by then. Medicine, as I understood it, seemed to require a gestalt form of thought, involving collaboration across many different disciplines such as primary care doctors, chemists, epidemiologists, and public health officials, all inextricable from quality practice.
+
+During my undergraduate years at Cal Poly, I continued to further this curiosity. I completed courses pertinent to my medical interests, while learning how to read clinical trials on my own through writing about different topics such as sham surgeries, drug classes, and surrogate endpoints. Through my research on UTIs, I learned to ask meaningful questions and develop my patience, as research often requires. Whilst research gave structure to my curiosity, service gave it direction.
+
+That direction became clearest through my volunteering at juvenile hall. Compassion was not merely an abstract concept. It involved showing up consistently, getting to know the youth beyond their charges, entire histories that were only visible in fragments—habits, jokes, silences—which sometimes manifested themselves in estranging, previously unknown ways. I believe I began to understand why medicine attracts me beyond the academic or intellectual pursuit. The work asks for scientific curiosity, but it also requires the ability to remain present with another person’s fear or pain, even when it is uncomfortable or inconvenient.
+
+The ideal physician joins knowledge with action. As such, while I acknowledge how other professions may serve deeply and nobly in this respect, medicine requires one to study disease rigorously, with moral obligation, while listening to another person’s suffering and remaining accountable for consequences. The vocation attracts me because medicine sits at the intersection between scientific rigor and human receptiveness.

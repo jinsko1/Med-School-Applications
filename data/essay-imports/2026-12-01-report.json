@@ -1,0 +1,1048 @@
+{
+  "source": "/Users/jinko/Documents/Zettlr/Misc/MedPersonalStatement.md",
+  "source_sha256": "8fd3119d671badfc7a2aa5df2aa566fec6a611b549c2f4e0793199e0a52f795a",
+  "reported_on": "2026-12-01",
+  "remaining_unfilled": [
+    {
+      "destination": "schools/uc-davis/essays/prompt-01.draft.md",
+      "title": "Application Concerns",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/temple/essays/prompt-05.draft.md",
+      "title": "COVID Impact",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/emory/essays/prompt-01.draft.md",
+      "title": "Curriculum / Current Year Plan",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/vermont-larner/essays/prompt-05.draft.md",
+      "title": "Additional Information",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/wisconsin/essays/prompt-05.draft.md",
+      "title": "COVID Impact",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/albany/essays/prompt-02.draft.md",
+      "title": "Academic Inconsistencies",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/albany/essays/prompt-03.draft.md",
+      "title": "Interrupted Attendance or Gaps",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/albany/essays/prompt-08.draft.md",
+      "title": "Most Meaningful Activity Impact",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-07.draft.md",
+      "title": "Gaps, Delays, or Academic Missteps",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-08.draft.md",
+      "title": "If Out of Coursework for Two Years",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-09.draft.md",
+      "title": "Reapplicant Improvement",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/quinnipiac-netter/essays/prompt-01.draft.md",
+      "title": "Application Year Plan",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/quinnipiac-netter/essays/prompt-06.draft.md",
+      "title": "Withdrawals or Breaks",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/new-york-medical-college/essays/prompt-01.draft.md",
+      "title": "Family Connection",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/new-york-medical-college/essays/prompt-02.draft.md",
+      "title": "Social Media Policy Explanation",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/new-york-medical-college/essays/prompt-03.draft.md",
+      "title": "COVID Disruptions",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/new-york-medical-college/essays/prompt-04.draft.md",
+      "title": "Technical Standards Attestation",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/cusm/essays/prompt-06.draft.md",
+      "title": "Underloaded Terms Explanation",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/umass-chan/essays/prompt-06.draft.md",
+      "title": "Reapplicant Candidacy Strengthening",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/roseman/essays/prompt-04.draft.md",
+      "title": "Gap Time Explanation",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/belmont-frist/essays/prompt-04.draft.md",
+      "title": "Reapplicant Changes",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/california-northstate/essays/prompt-05.draft.md",
+      "title": "Education Not Continuous",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    },
+    {
+      "destination": "schools/california-northstate/essays/prompt-06.draft.md",
+      "title": "Reapplicant Accomplishments",
+      "reason": "No corresponding completed response identified in the supplied collection; no personal facts or attestation invented."
+    }
+  ],
+  "uninspected_locally": [],
+  "imports": [
+    {
+      "destination": "schools/uc-davis/essays/prompt-02.draft.md",
+      "source_section": "Davis / Connection",
+      "heading_line": 1026,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 22,
+      "raw_character_count": 153,
+      "limit": "500 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Regional Connection",
+        "limit": "500 characters",
+        "themes": [
+          "community"
+        ],
+        "text": "Do you have a connection to Northern or Central California?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# UC Davis School of Medicine - Regional Connection Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "09fb6bf9fc8b237fa5102849d9a07b8493df1f40dc0e5a6773f7b8ee4afa275f"
+    },
+    {
+      "destination": "schools/uc-davis/essays/prompt-03.draft.md",
+      "source_section": "Davis / Activity Descriptions",
+      "heading_line": 1029,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 225,
+      "raw_character_count": 1477,
+      "limit": "1500 characters each for up to 3 activities",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "UC Davis-Relevant Activities",
+        "limit": "1500 characters each for up to 3 activities",
+        "themes": [
+          "service",
+          "clinical",
+          "mission-fit"
+        ],
+        "text": "Please list the activities you would like to be considered in your application to UC Davis. The secondary activities may be used to highlight your experiences specifically relevant for UC Davis. Please only list three. Briefly describe each activity and its significance. How did it prepare you for a medical career?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# UC Davis School of Medicine - UC Davis-Relevant Activities Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "cd971091ca7003b3e1fa84f5b85cd3a1341d2739b867c3e2022b567c4f1e440e"
+    },
+    {
+      "destination": "schools/temple/essays/prompt-01.draft.md",
+      "source_section": "Temple / Activities and Values",
+      "heading_line": 787,
+      "action": "fill",
+      "prompt_inferred": true,
+      "reason": "The supplied section discusses formative service experiences and values, not specific reasons for choosing Temple.",
+      "word_count": 317,
+      "raw_character_count": 1963,
+      "limit": "Not provided for inferred prompt",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Temple",
+        "limit": "2000 characters",
+        "themes": [
+          "why-school"
+        ],
+        "text": "What is the nature of your interest in the Lewis Katz School of Medicine?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Lewis Katz School of Medicine at Temple University - Why Temple Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "7bbda70ab05ed18eb288cdc8befd64b1bde751d5a67b19ce63b3b82f16784da8"
+    },
+    {
+      "destination": "schools/temple/essays/prompt-02.draft.md",
+      "source_section": "Temple / Diversity and Unique",
+      "heading_line": 802,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 316,
+      "raw_character_count": 1973,
+      "limit": "2000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "What Makes You Unique",
+        "limit": "2000 characters",
+        "themes": [
+          "diversity-equity",
+          "challenge"
+        ],
+        "text": "Describe what makes you unique as an applicant, an obstacle that you had to overcome, or how you will contribute to the Katz community."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Lewis Katz School of Medicine at Temple University - What Makes You Unique Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "1b7e6326b9086c9abaedbef5557c1e3cfa0413f3342088a5c73f5bae63d9f8eb"
+    },
+    {
+      "destination": "schools/temple/essays/prompt-03.draft.md",
+      "source_section": "Temple / Campus Selection",
+      "heading_line": 779,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 225,
+      "raw_character_count": 1489,
+      "limit": "2000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Campus Interest",
+        "limit": "2000 characters",
+        "themes": [
+          "why-school"
+        ],
+        "text": "Tell us about your special interest in the campus you selected."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Lewis Katz School of Medicine at Temple University - Campus Interest Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "430930538173f7cee1440f1bc1f95672eece1ea70bf948f79bc1afbe01451388"
+    },
+    {
+      "destination": "schools/temple/essays/prompt-04.draft.md",
+      "source_section": "Temple / Plans",
+      "heading_line": 814,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 205,
+      "raw_character_count": 1352,
+      "limit": "2000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Current Year Plans",
+        "limit": "2000 characters",
+        "themes": [
+          "gap-year"
+        ],
+        "text": "What are your plans for the current year?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/current-and-gap-year.draft.md",
+      "previous_draft": "# Current Activities / Gap Year Shared Draft\n\nUse for prompts asking what you are doing from application through matriculation or explaining time away from school.\n\nWrite the reusable essay core here. Keep school-specific names, programs, and final tailoring in each school's local notes file.\n",
+      "body_sha256": "b79b805c218bd6e24413ae73e54a01d2a82f5c1bd4917b7022276f66311e1693"
+    },
+    {
+      "destination": "schools/emory/essays/prompt-02.draft.md",
+      "source_section": "Emory / Experiences",
+      "heading_line": 1069,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 201,
+      "raw_character_count": 1316,
+      "limit": "200 words",
+      "warnings": [
+        "201 words exceeds the cached 200-word limit; wording preserved."
+      ],
+      "previous_prompt": {
+        "title": "Health-Related Experiences",
+        "limit": "200 words",
+        "themes": [
+          "clinical"
+        ],
+        "text": "Briefly describe your health-related experiences. Be sure to include important experiences that are in your AMCAS application, as well as any recent experiences."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Emory University School of Medicine - Health-Related Experiences Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "c82f50ef83fe1c7d39ddd104a94264fbbab32805431d4fef6c76c3042c0b91f2"
+    },
+    {
+      "destination": "schools/emory/essays/prompt-03.draft.md",
+      "source_section": "Emory / Why Emory",
+      "heading_line": 1080,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 164,
+      "raw_character_count": 1074,
+      "limit": "200 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Emory",
+        "limit": "200 words",
+        "themes": [
+          "why-school"
+        ],
+        "text": "Briefly describe your interest in Emory and the Emory degree program you have selected."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Emory University School of Medicine - Why Emory Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "c640b66bca04da5de4bcfe3455e1f908bab5942c811ec731871b9efa3f930ee1"
+    },
+    {
+      "destination": "schools/wisconsin/essays/prompt-01.draft.md",
+      "source_section": "Wisconsin / Mission",
+      "heading_line": 940,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 375,
+      "raw_character_count": 2383,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Mission Fit",
+        "limit": "500 words",
+        "themes": [
+          "mission-fit",
+          "why-school"
+        ],
+        "text": "The Admissions Committee is committed to holistic, mission-aligned evaluation of all applicants. Review our institution’s mission. Using specific examples, discuss how and why you believe you are a good fit for the University of Wisconsin School of Medicine and Public Health."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# University of Wisconsin School of Medicine and Public Health - Mission Fit Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "32a755c32bbc08bdf63594d5ee3d9292cfbf7484108102dc84d215e657ccd40d"
+    },
+    {
+      "destination": "schools/wisconsin/essays/prompt-02.draft.md",
+      "source_section": "Wisconsin / Growth",
+      "heading_line": 951,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": "Demonstrates the distinct competency of commitment to learning and growth through self-directed reading and writing.",
+      "word_count": 225,
+      "raw_character_count": 1407,
+      "limit": "250 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Competency 1",
+        "limit": "250 words",
+        "themes": [
+          "values"
+        ],
+        "text": "Choose one of the professional competencies that has been a point of pride or emphasis on your path to medical school. Using specific examples, describe how you have demonstrated it in your experiences to date."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# University of Wisconsin School of Medicine and Public Health - Competency 1 Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "17a3b1a2116eb6037242ffcb48e1e9512c8e80434d84db85b97860b2da89aa61"
+    },
+    {
+      "destination": "schools/wisconsin/essays/prompt-03.draft.md",
+      "source_section": "Wisconsin / Challenge",
+      "heading_line": 958,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": "Demonstrates resilience and adaptability, distinct from the learning-and-growth example in Competency 1.",
+      "word_count": 231,
+      "raw_character_count": 1501,
+      "limit": "250 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Competency 2",
+        "limit": "250 words",
+        "themes": [
+          "values"
+        ],
+        "text": "Choose a different professional competency that has been another point of pride or emphasis. Using specific examples, describe how you have demonstrated this one in your experiences to date."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# University of Wisconsin School of Medicine and Public Health - Competency 2 Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "8b480ef313a56b9b811bb8bfe3f00f900b493020baf9f5c87b4d138fee349b04"
+    },
+    {
+      "destination": "schools/mcw/essays/prompt-02.draft.md",
+      "source_section": "MCW / Why MCW",
+      "heading_line": 327,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 148,
+      "raw_character_count": 1003,
+      "limit": "Not listed in portal text provided",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why MCW",
+        "limit": "Not listed in portal text provided",
+        "themes": [
+          "why-school"
+        ],
+        "text": "How will MCW uniquely prepare you for your future goals?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Medical College of Wisconsin - Why MCW Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "d198fa3fcb0edb8c9de7430b44e49f023a9fe84359b66669954b28eef1fc339c"
+    },
+    {
+      "destination": "schools/mcw/essays/prompt-04.draft.md",
+      "source_section": "MCW / Adapt",
+      "heading_line": 341,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 352,
+      "raw_character_count": 2002,
+      "limit": "Not listed in portal text provided",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "New Environment and Community Engagement",
+        "limit": "Not listed in portal text provided",
+        "themes": [
+          "service",
+          "community",
+          "mission-fit"
+        ],
+        "text": "MCW is committed to its missions of community engagement and improving health for all. MCW medical students play an important role in advancing these missions by working with and within various communities throughout Wisconsin which requires adaptability and a willingness to learn from new experiences. Describe a time where you entered a new environment or situation, how you adapted, what you learned, and how that experience helped you grow in your ability to serve others and contribute to MCW’s missions during your education."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Medical College of Wisconsin - New Environment and Community Engagement Draft\n\n_Not linked to a shared essay draft: this MCW prompt asks for a school-specific adaptation and community-engagement story._\n\nWrite your current draft here.\n",
+      "body_sha256": "58c6bfbfcc1f2c08a1358107feff4cbfab093f6eed1e9c51a0c081f38accb49a"
+    },
+    {
+      "destination": "schools/albany/essays/prompt-01.draft.md",
+      "source_section": "Albany / Describe Yourself",
+      "heading_line": 504,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 156,
+      "raw_character_count": 1000,
+      "limit": "1000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Describe Yourself",
+        "limit": "1000 characters",
+        "themes": [
+          "community",
+          "values"
+        ],
+        "text": "Describe yourself."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Albany Medical College - Describe Yourself Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "03224b7d19a7fe439189ce489d4b0e2074c4952b537e9852ad7b81dbbf5294a5"
+    },
+    {
+      "destination": "schools/albany/essays/prompt-06.draft.md",
+      "source_section": "Albany / Community",
+      "heading_line": 525,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 162,
+      "raw_character_count": 998,
+      "limit": "1000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Community Identity",
+        "limit": "1000 characters",
+        "themes": [
+          "community"
+        ],
+        "text": "Tell us about a community with which you identify and how you are involved with it."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Albany Medical College - Community Identity Draft\n\n_Not linked to a shared essay draft: another Albany Medical College prompt already uses the Diversity / Community Contribution shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "e96cefba5f471837982814143b7ff4130eb7b0bbc619108896c4f5524f82c1ca"
+    },
+    {
+      "destination": "schools/albany/essays/prompt-07.draft.md",
+      "source_section": "Albany / Additional Info",
+      "heading_line": 530,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The current shared fun-fact answer is not the applicant's supplied Albany-specific additional information.",
+      "word_count": 126,
+      "raw_character_count": 844,
+      "limit": "1000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Anything Else",
+        "limit": "1000 characters",
+        "themes": [
+          "additional-info"
+        ],
+        "text": "Is there anything else you would like the admissions committee to know when reviewing your application? If so, please use the space provided."
+      },
+      "previous_symlink": "../../../essays/shared-drafts/additional-info.draft.md",
+      "previous_draft": "# Additional Information Shared Draft\n\nDespite constant practice during my juvenile hall visits, I remain a poor card-game player. Perhaps I am simply inept in this particular field of entertainment; I am not certain. In the coming year, I suppose the youth will test this through their usual taunting invitations.\n\nThe point is—as I have not elaborated on this much elsewhere in my application—that I learned through regular contact with people that service often begins with the mundane and unglamorous. Something as ordinary as eating food together, playing card games, and sharing art may be the beginning of what matters most in service.\n",
+      "body_sha256": "56a8ab4d498f652ddf1fba6ce81c6f0c39d5efdfb76f959da2c1fb439afedaea"
+    },
+    {
+      "destination": "schools/drexel/essays/prompt-01.draft.md",
+      "source_section": "Drexel / Why Campus",
+      "heading_line": 834,
+      "action": "fill",
+      "prompt_inferred": true,
+      "reason": "The supplied essay explains the Philadelphia campus choice, not an application-year activities plan.",
+      "word_count": 217,
+      "raw_character_count": 1461,
+      "limit": "Not provided for inferred prompt",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Current and Recent Activities",
+        "limit": "2000 characters",
+        "themes": [
+          "gap-year",
+          "clinical",
+          "service"
+        ],
+        "text": "Please discuss all of your current and recent activities and engagements that have prepared you for medical school. Please be sure to include any traditional and/or non-traditional clinical exposures and volunteering experiences that you have done that are not already included in your application."
+      },
+      "previous_symlink": "../../../essays/shared-drafts/current-and-gap-year.draft.md",
+      "previous_draft": "# Current Activities / Gap Year Shared Draft\n\nUse for prompts asking what you are doing from application through matriculation or explaining time away from school.\n\nWrite the reusable essay core here. Keep school-specific names, programs, and final tailoring in each school's local notes file.\n",
+      "body_sha256": "3171269ee7b5c1ea95b77e7ce35fb5277bab444aa2e8e19e5038ebf8c985e7f7"
+    },
+    {
+      "destination": "schools/drexel/essays/prompt-02.draft.md",
+      "source_section": "Drexel / Fit",
+      "heading_line": 825,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 213,
+      "raw_character_count": 1390,
+      "limit": "1500 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Drexel and Mission Fit",
+        "limit": "1500 characters",
+        "themes": [
+          "why-school",
+          "mission-fit"
+        ],
+        "text": "Why are you interested in Drexel? Please also explain how you meet various elements of our mission - compassionate care, diversity, spirited inquiry, collaboration, and opportunity."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Drexel University College of Medicine - Why Drexel and Mission Fit Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "8a357194d1ba21b93ddcea073eb3a08478cdf614735b49191f29a6522376ae30"
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-01.draft.md",
+      "source_section": "Loyola / Religion",
+      "heading_line": 842,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 365,
+      "raw_character_count": 2404,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Jesuit Mission Resonance",
+        "limit": "500 words",
+        "themes": [
+          "why-school",
+          "mission-fit"
+        ],
+        "text": "As you consider Loyola University Chicago Stritch School of Medicine, please tell us what resonates with you regarding our mission as a Jesuit, Catholic medical school? Consider also what you may be curious about regarding our institutional mission and identity."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Loyola University Chicago Stritch School of Medicine - Jesuit Mission Resonance Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "62bc0a0a189f073a59cc804fd93bf35237d951f2ab335706838b6ffe019c6537"
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-02.draft.md",
+      "source_section": "Loyola / Life",
+      "heading_line": 853,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The current shared answer discusses future healthcare changes rather than the applicant's decision to pursue medicine.",
+      "word_count": 424,
+      "raw_character_count": 2797,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Medicine",
+        "limit": "500 words",
+        "themes": [
+          "future-goals",
+          "clinical"
+        ],
+        "text": "Considering all that you could do with your life, how have you discerned your decision to become a physician? What is particular to the practice of medicine and the vocation of a physician that draws you to apply to medical school versus another helping/caring profession? What experiences, conversations, and encounters have informed your decision to apply?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/future-goals.draft.md",
+      "previous_draft": "# Future Goals Shared Draft\n\nOver the next decade, I hope to see the field evolve into a more inclusive form of evidence-based medicine, one that advocates for addressing the lack of research in certain populations, thus questioning whom interventions work for, addressing, in particular, the disconcerting lack of research in women’s health.\n\nMy research in UTIs revealed this disparity, as I found the literature concerning UTIs in women shamefully sparse. On top of the myriad of health problems that post-menopausal women face, recurrent urinary tract infections cause significant discomfort and economic burden yet remain understudied, revealing a desperate need for trials that evaluate the treatment and prophylaxis of UTIs in women.\n\nThe biased evidence base is especially true of clinical trials, and to imagine that many providers base their care on skewed populations appalls me. I find rectifying these gaps in medicine a priority in the coming years and therefore hope to see a more inclusive form of healthcare that serves patients equitably.\n\n### Like Best\n\nSurely, the best part of being a physician is the lifelong intellectual endeavor the profession demands. As the literature changes and standards of care shift, one must learn to be critical, keep up with one’s field, and recognize where knowledge is insufficient. I already find enjoyment in this process as I read clinical trials when I can, writing about topics that interest me, such as sham surgeries, drug classes, and surrogate endpoints. As a physician, it becomes imperative that I pursue questions not simply assigned to me. Medicine would allow this habit to become a responsibility rather than a mere interest.\n\nAdditionally, beyond purely furthering my own medical education, I look forward to the intersection of intellectual work and human experience. When reading fiction, one participates in an exchange of consciousnesses, temporarily occupying another mind. In medicine, this attempt to understand another person becomes ever more pertinent and consequential. Patients bring experiences, social circumstances, and perspectives hitherto unknown, and the physician must listen carefully while also thinking clinically.\n\nI think I will find fulfillment in that medicine asks for both self-directed learning and receptiveness to unknown, sometimes even estranging perspectives. It is a never-ending intellectual endeavor, but one grounded in service.\n\n### Like Least\n\nShould I have the fortune to practice medicine in underserved communities, I acknowledge that many manifestations of illness are mere facades for more systemic, underlying causes that stretch their roots to the social determinants of health. Knowing this, as a future physician, I may not possess the power to immediately alleviate a patient’s pain, begotten from deeper, more sinister conditions; instead, I may only be able to treat the visible, superficial consequences.\n\nAll this logically follows, but facing it in person, with a real patient before me, is, I imagine, an incredibly disheartening feeling. Drawing from what little I know, that would most likely be my least favorite aspect of being a physician.\n\nThat being said, this only turns my attention to advocacy and strengthens my will to change the political infrastructure that allows such mortal inequities to persist.\n\n### Goals\n\nAs I say, as a future physician, I’d like to practice medicine in underserved communities, where need is greatest but care is often sparse. Much of disease has been produced far before the encounter in the clinical setting. I hope to treat disease while remaining conscious of the underlying structures that exacerbate it: poverty, unstable housing, stigma, and limited access to care.\n\nI may never fully understand a patient’s lived experience, and it would be presumptuous to claim otherwise. But I can ask questions carefully, resist the urge to form biases, and recognize that circumstance often masquerades as character. If medicine often takes place downstream, I hope to spend my career asking what can be done upstream.\n\n### Why Eastern Virginia\n\nA medical education at VHS-EVMS at ODU agrees with what I have learnt through service and research, allowing me to become the kind of physician I hope to be: one who is constantly aware of the community and attentive to the social determinants of health, while conducting clinically relevant research.\n\nI much appreciate the curriculum, which places many pertinent experiences early in medical education. Training in a Level 1 trauma facility is an uncommon opportunity and would expose me to the breadth of medicine, and therefore to the different social realities real patients face.\n\nFurther, my years conducting UTI research have made me want to continue asking pertinent, puzzling questions. VHS-EVMS’s medical student research opportunities would allow me to preserve this habit of inquiry while staying grounded in service.\n\n### Diversity\n\nMy service in juvenile hall taught me how easily a person can be reduced to the most visible or troubling part of their history—and therefore prepared me to work with diverse environments. Among the youth I encountered, I was most struck by the lived difference between “A” and me. He had endured what no child deserves to endure, and yet, in casual conversation, one would never discern such a grave history.\n\nThough I am ashamed to admit, perhaps somewhere within myself, I had presumptuously assumed him to be somehow inherently different; so different from me that I could hardly comprehend the distance between us. Yet, by degrees, through card games, conversations, and his art, I came to know him beyond his charge. This challenged the way I understood circumstance and character. Had I been born into a childhood as adverse as “A’s,” even if I were fundamentally myself, my life could have taken a very different path. My fortunate circumstances were purely due to chance, not some inherent virtuous quality I possess.\n\nThrough medical school, I hope to continue learning how social variables shape health. I hope to carry this lesson into medicine: that no person should be reduced to the most visible part of their history. By asking questions and resisting the urge to form biases, I hope to provide care that is equitable, inclusive, and grounded in the dignity of the human before me, while sharing these virtues with my peers.\n\nFurther, my love for reading—fiction and nonfiction—serves as an intellectual praxis. When reading fiction, one participates in an exchange of consciousnesses, as it were, temporarily occupying another mind. In this state, the reader is introduced to new experiences, social circumstances, and perspectives hitherto unknown. I believe this makes me more receptive to new ideas, more understanding of others, and more culturally aware, therefore making me a better peer for my fellow medical students.\n",
+      "body_sha256": "3b1772622de8327b3dda0037bcde46a4ad310e630695871433f0c2770cb86c07"
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-04.draft.md",
+      "source_section": "Loyola / Feedback",
+      "heading_line": 879,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The current shared hospice challenge does not describe the professor's feedback disagreement supplied here.",
+      "word_count": 373,
+      "raw_character_count": 2254,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Disagreeing with Feedback",
+        "limit": "500 words",
+        "themes": [
+          "challenge",
+          "values"
+        ],
+        "text": "Describe a time you received feedback about your performance and disagreed with the feedback. What did you disagree with? How did you handle it?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/challenge-resilience.draft.md",
+      "previous_draft": "# Challenge / Resilience Shared Draft\n\nUnderstandably, at ninety-four years old, my hospice client did not enjoy the physical therapy exercises her daughter expected her to complete. Each time I visited, her daughter reminded me to ensure that the exercises were done, though my client always expressed clear reluctance.\n\nBefore her exercises, she would often coop herself up in the restroom, refusing to come out. Persistent knocking and questioning made little progress, and I was unsure how to respond. This happened on multiple occasions, leaving her daughter disappointed that her mother had not completed the exercises—a warranted reaction, given that she simply wanted her mother to remain as healthy and strong as possible.\n\nPerhaps feeling pressured by this, I continued pressing my client to complete her exercises. In retrospect, I should have responded with more flexibility. So gradually, rather than pressing her, I waited patiently and allowed her to come out on her own terms, after which I completed the exercises alongside her, sharing the burden rather than merely making her endure them alone. The experience revealed how vulnerable I may be to pressure when doing what seems responsible. But more importantly, I learnt how I must adjust my approach and be flexible despite that when persistence becomes an imposition.\n",
+      "body_sha256": "3475b1817d2e9ce82758a415dd5ab86b32fc65bb2c5ac5704f9b7c8b36bc7f6d"
+    },
+    {
+      "destination": "schools/loyola-stritch/essays/prompt-05.draft.md",
+      "source_section": "Loyola / Rigor",
+      "heading_line": 893,
+      "action": "fill",
+      "prompt_inferred": true,
+      "reason": "The supplied essay addresses academic preparation, self-directed learning, time management and stress, not a non-academic conflict.",
+      "word_count": 462,
+      "raw_character_count": 2924,
+      "limit": "Not provided for inferred prompt",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Non-Academic Challenge or Conflict",
+        "limit": "500 words",
+        "themes": [
+          "challenge"
+        ],
+        "text": "Describe a non-academic personal/professional challenge or conflict that you have experienced. Explain what skills, resources and/or strategies you employed to resolve the problem."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Loyola University Chicago Stritch School of Medicine - Non-Academic Challenge or Conflict Draft\n\n_Not linked to a shared essay draft: another Loyola University Chicago Stritch School of Medicine prompt already uses the Challenge / Resilience shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "0b6bff61b2e715a20d52b6993ab95004629e1dbc5226137763b529c388569930"
+    },
+    {
+      "destination": "schools/quinnipiac-netter/essays/prompt-02.draft.md",
+      "source_section": "Quinnipac / Interests",
+      "heading_line": 979,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 166,
+      "raw_character_count": 1162,
+      "limit": "200 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Specialty Interests and Future Career",
+        "limit": "200 words",
+        "themes": [
+          "future-goals"
+        ],
+        "text": "Although your interests may change, how do you currently envision your specialty interests and future career in medicine and why?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Frank H. Netter M.D. School of Medicine at Quinnipiac University - Specialty Interests and Future Career Draft\n\n_Not linked to a shared essay draft: another Frank H. Netter M.D. School of Medicine at Quinnipiac University prompt already uses the Current Activities / Gap Year shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "4a7871cca0453b72182f42272f4014f1f3455a71d3bb3c8bc556f2dd11c95ad2"
+    },
+    {
+      "destination": "schools/quinnipiac-netter/essays/prompt-05.draft.md",
+      "source_section": "Quinnipac / Diversity",
+      "heading_line": 1009,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 304,
+      "raw_character_count": 1828,
+      "limit": "400 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Service with People from Different Backgrounds",
+        "limit": "400 words",
+        "themes": [
+          "service",
+          "diversity-equity"
+        ],
+        "text": "At Netter SOM, we value service to each other and others in the community. Please share how you have made efforts to work with people from a different background than you. What did you learn from these efforts?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Frank H. Netter M.D. School of Medicine at Quinnipiac University - Service with People from Different Backgrounds Draft\n\n_Not linked to a shared essay draft: another Frank H. Netter M.D. School of Medicine at Quinnipiac University prompt already uses the Diversity / Community Contribution shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "37cf3438b4ec2e00d415fdeeb645778bee8f9d3084d7fe5c11f96bac3bc55322"
+    },
+    {
+      "destination": "schools/tulane/essays/prompt-01.draft.md",
+      "source_section": "Tulane / Why Tulane",
+      "heading_line": 385,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 138,
+      "raw_character_count": 968,
+      "limit": "150 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Tulane",
+        "limit": "150 words",
+        "themes": [
+          "why-school",
+          "mission-fit"
+        ],
+        "text": "Tulane University School of Medicine’s mission statement states: We improve human health and foster healthy communities through discovery and translation of the best science into clinical practice and education; to deliver the highest quality patient care and prepare the next generation of distinguished clinical and scientific leaders. Briefly describe how this statement resonates with your desire to attend Tulane University School of Medicine."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Tulane University School of Medicine - Why Tulane Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "acd489887e315596ba6b3f9478df4828ebbef8455d88f6a90d2839ffe2b9a69e"
+    },
+    {
+      "destination": "schools/tulane/essays/prompt-03.draft.md",
+      "source_section": "Tulane / Reference",
+      "heading_line": 396,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 147,
+      "raw_character_count": 868,
+      "limit": "150 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "How Others Describe You",
+        "limit": "150 words",
+        "themes": [
+          "values"
+        ],
+        "text": "Who knows you best and how would they describe you?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Tulane University School of Medicine - How Others Describe You Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "9a47db0db07b46b6a40e873761fccd9b3940108162854e458a9b2a73e782acbb"
+    },
+    {
+      "destination": "schools/uc-riverside/essays/prompt-01.draft.md",
+      "source_section": "UCR / School Fit",
+      "heading_line": 707,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 192,
+      "raw_character_count": 1246,
+      "limit": "250 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Mission Fit and Class Contribution",
+        "limit": "250 words",
+        "themes": [
+          "mission-fit",
+          "service"
+        ],
+        "text": "The mission of the UCR School of Medicine is to improve the health of the people of California and, especially, to serve Inland Southern California by training a diverse workforce of physicians and by developing innovative research and health care delivery programs that will improve the health of the medically underserved in the region and become models to be emulated throughout the state and nation. What experiences, skills, and abilities will you bring to the class to fulfill this mission?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# University of California, Riverside School of Medicine - Mission Fit and Class Contribution Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "e14bc82dfebdd2ab0c7ffabd487dc4ae8ba4403ba419d80792d7d3adcf5ee3d0"
+    },
+    {
+      "destination": "schools/uc-riverside/essays/prompt-02.draft.md",
+      "source_section": "UCR / Values",
+      "heading_line": 714,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 197,
+      "raw_character_count": 1288,
+      "limit": "250 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "School Value in Practice",
+        "limit": "250 words",
+        "themes": [
+          "values"
+        ],
+        "text": "The values of the UCR SOM are integrity, innovation, inclusion, excellence, accountability and respect. Please choose one of the values and tell us how you have personally experienced it or have seen it emulated in a clinical setting."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# University of California, Riverside School of Medicine - School Value in Practice Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "a656eb0e668e73309f9ab5142b29f3f86af6a88a430266b69891d99da8294e5e"
+    },
+    {
+      "destination": "schools/cusm/essays/prompt-02.draft.md",
+      "source_section": "CUSM / Critique",
+      "heading_line": 1149,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The existing shared hospice challenge does not answer the request for criticism and the response to it.",
+      "word_count": 150,
+      "raw_character_count": 927,
+      "limit": "150 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Criticism",
+        "limit": "150 words",
+        "themes": [
+          "challenge",
+          "values"
+        ],
+        "text": "Describe the last time you were criticized by a peer or supervisor. How did you handle it?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/challenge-resilience.draft.md",
+      "previous_draft": "# Challenge / Resilience Shared Draft\n\nUnderstandably, at ninety-four years old, my hospice client did not enjoy the physical therapy exercises her daughter expected her to complete. Each time I visited, her daughter reminded me to ensure that the exercises were done, though my client always expressed clear reluctance.\n\nBefore her exercises, she would often coop herself up in the restroom, refusing to come out. Persistent knocking and questioning made little progress, and I was unsure how to respond. This happened on multiple occasions, leaving her daughter disappointed that her mother had not completed the exercises—a warranted reaction, given that she simply wanted her mother to remain as healthy and strong as possible.\n\nPerhaps feeling pressured by this, I continued pressing my client to complete her exercises. In retrospect, I should have responded with more flexibility. So gradually, rather than pressing her, I waited patiently and allowed her to come out on her own terms, after which I completed the exercises alongside her, sharing the burden rather than merely making her endure them alone. The experience revealed how vulnerable I may be to pressure when doing what seems responsible. But more importantly, I learnt how I must adjust my approach and be flexible despite that when persistence becomes an imposition.\n",
+      "body_sha256": "4226dfdcbd3ec1a27dae00eb8b56284a584923bafbfd715b2faf317e3873f2b5"
+    },
+    {
+      "destination": "schools/cusm/essays/prompt-03.draft.md",
+      "source_section": "CUSM / Difficulty Collaborating",
+      "heading_line": 1156,
+      "action": "fill",
+      "prompt_inferred": true,
+      "reason": "The supplied essay describes adapting care to a reluctant hospice client; it does not label that person as inherently difficult to get along with.",
+      "word_count": 113,
+      "raw_character_count": 757,
+      "limit": "Not provided for inferred prompt",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Working with a Difficult Person",
+        "limit": "150 words",
+        "themes": [
+          "teamwork",
+          "challenge"
+        ],
+        "text": "Give an example of when you had to work with someone who was difficult to get along with. Why was this person difficult? How did you handle that person?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# California University of Science and Medicine - Working with a Difficult Person Draft\n\n_Not linked to a shared essay draft: another California University of Science and Medicine prompt already uses the Challenge / Resilience shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "0875a1cda24bd7d780927702a3080feba6095560f91ba937aa320a04cdaf91a6"
+    },
+    {
+      "destination": "schools/cusm/essays/prompt-04.draft.md",
+      "source_section": "CUSM / Integrity",
+      "heading_line": 1163,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 109,
+      "raw_character_count": 760,
+      "limit": "150 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Integrity",
+        "limit": "150 words",
+        "themes": [
+          "values"
+        ],
+        "text": "What would be the best example that shows you are a person of integrity?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# California University of Science and Medicine - Integrity Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "d61324aaba40f62ca6291b095a770586399eded4f69d14fd588a53c762439a6c"
+    },
+    {
+      "destination": "schools/cusm/essays/prompt-05.draft.md",
+      "source_section": "CUSM / Ten Years",
+      "heading_line": 1170,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The shared answer predicts healthcare-system changes rather than describing the applicant's own future practice.",
+      "word_count": 129,
+      "raw_character_count": 856,
+      "limit": "150 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Ten Years from Now",
+        "limit": "150 words",
+        "themes": [
+          "future-goals"
+        ],
+        "text": "If given the opportunity to attend medical school, where would you see yourself in ten years?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/future-goals.draft.md",
+      "previous_draft": "# Future Goals Shared Draft\n\nOver the next decade, I hope to see the field evolve into a more inclusive form of evidence-based medicine, one that advocates for addressing the lack of research in certain populations, thus questioning whom interventions work for, addressing, in particular, the disconcerting lack of research in women’s health.\n\nMy research in UTIs revealed this disparity, as I found the literature concerning UTIs in women shamefully sparse. On top of the myriad of health problems that post-menopausal women face, recurrent urinary tract infections cause significant discomfort and economic burden yet remain understudied, revealing a desperate need for trials that evaluate the treatment and prophylaxis of UTIs in women.\n\nThe biased evidence base is especially true of clinical trials, and to imagine that many providers base their care on skewed populations appalls me. I find rectifying these gaps in medicine a priority in the coming years and therefore hope to see a more inclusive form of healthcare that serves patients equitably.\n\n### Like Best\n\nSurely, the best part of being a physician is the lifelong intellectual endeavor the profession demands. As the literature changes and standards of care shift, one must learn to be critical, keep up with one’s field, and recognize where knowledge is insufficient. I already find enjoyment in this process as I read clinical trials when I can, writing about topics that interest me, such as sham surgeries, drug classes, and surrogate endpoints. As a physician, it becomes imperative that I pursue questions not simply assigned to me. Medicine would allow this habit to become a responsibility rather than a mere interest.\n\nAdditionally, beyond purely furthering my own medical education, I look forward to the intersection of intellectual work and human experience. When reading fiction, one participates in an exchange of consciousnesses, temporarily occupying another mind. In medicine, this attempt to understand another person becomes ever more pertinent and consequential. Patients bring experiences, social circumstances, and perspectives hitherto unknown, and the physician must listen carefully while also thinking clinically.\n\nI think I will find fulfillment in that medicine asks for both self-directed learning and receptiveness to unknown, sometimes even estranging perspectives. It is a never-ending intellectual endeavor, but one grounded in service.\n\n### Like Least\n\nShould I have the fortune to practice medicine in underserved communities, I acknowledge that many manifestations of illness are mere facades for more systemic, underlying causes that stretch their roots to the social determinants of health. Knowing this, as a future physician, I may not possess the power to immediately alleviate a patient’s pain, begotten from deeper, more sinister conditions; instead, I may only be able to treat the visible, superficial consequences.\n\nAll this logically follows, but facing it in person, with a real patient before me, is, I imagine, an incredibly disheartening feeling. Drawing from what little I know, that would most likely be my least favorite aspect of being a physician.\n\nThat being said, this only turns my attention to advocacy and strengthens my will to change the political infrastructure that allows such mortal inequities to persist.\n\n### Goals\n\nAs I say, as a future physician, I’d like to practice medicine in underserved communities, where need is greatest but care is often sparse. Much of disease has been produced far before the encounter in the clinical setting. I hope to treat disease while remaining conscious of the underlying structures that exacerbate it: poverty, unstable housing, stigma, and limited access to care.\n\nI may never fully understand a patient’s lived experience, and it would be presumptuous to claim otherwise. But I can ask questions carefully, resist the urge to form biases, and recognize that circumstance often masquerades as character. If medicine often takes place downstream, I hope to spend my career asking what can be done upstream.\n\n### Why Eastern Virginia\n\nA medical education at VHS-EVMS at ODU agrees with what I have learnt through service and research, allowing me to become the kind of physician I hope to be: one who is constantly aware of the community and attentive to the social determinants of health, while conducting clinically relevant research.\n\nI much appreciate the curriculum, which places many pertinent experiences early in medical education. Training in a Level 1 trauma facility is an uncommon opportunity and would expose me to the breadth of medicine, and therefore to the different social realities real patients face.\n\nFurther, my years conducting UTI research have made me want to continue asking pertinent, puzzling questions. VHS-EVMS’s medical student research opportunities would allow me to preserve this habit of inquiry while staying grounded in service.\n\n### Diversity\n\nMy service in juvenile hall taught me how easily a person can be reduced to the most visible or troubling part of their history—and therefore prepared me to work with diverse environments. Among the youth I encountered, I was most struck by the lived difference between “A” and me. He had endured what no child deserves to endure, and yet, in casual conversation, one would never discern such a grave history.\n\nThough I am ashamed to admit, perhaps somewhere within myself, I had presumptuously assumed him to be somehow inherently different; so different from me that I could hardly comprehend the distance between us. Yet, by degrees, through card games, conversations, and his art, I came to know him beyond his charge. This challenged the way I understood circumstance and character. Had I been born into a childhood as adverse as “A’s,” even if I were fundamentally myself, my life could have taken a very different path. My fortunate circumstances were purely due to chance, not some inherent virtuous quality I possess.\n\nThrough medical school, I hope to continue learning how social variables shape health. I hope to carry this lesson into medicine: that no person should be reduced to the most visible part of their history. By asking questions and resisting the urge to form biases, I hope to provide care that is equitable, inclusive, and grounded in the dignity of the human before me, while sharing these virtues with my peers.\n\nFurther, my love for reading—fiction and nonfiction—serves as an intellectual praxis. When reading fiction, one participates in an exchange of consciousnesses, as it were, temporarily occupying another mind. In this state, the reader is introduced to new experiences, social circumstances, and perspectives hitherto unknown. I believe this makes me more receptive to new ideas, more understanding of others, and more culturally aware, therefore making me a better peer for my fellow medical students.\n",
+      "body_sha256": "65ccbf3dea5df601e2c171a762c2d2bd3ec8e7ad3b179261bc3ed2e8cecca3fc"
+    },
+    {
+      "destination": "schools/roseman/essays/prompt-01.draft.md",
+      "source_section": "Roseman / Obstacles",
+      "heading_line": 1178,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The short shared challenge core is not the supplied school-specific extended obstacles response.",
+      "word_count": 683,
+      "raw_character_count": 4387,
+      "limit": "500 to 1000 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Obstacles on the Journey to Medicine",
+        "limit": "500 to 1000 words",
+        "themes": [
+          "challenge"
+        ],
+        "text": "Please describe any obstacles that you have encountered during your journey to a career in medicine and how you overcame them."
+      },
+      "previous_symlink": "../../../essays/shared-drafts/challenge-resilience.draft.md",
+      "previous_draft": "# Challenge / Resilience Shared Draft\n\nUnderstandably, at ninety-four years old, my hospice client did not enjoy the physical therapy exercises her daughter expected her to complete. Each time I visited, her daughter reminded me to ensure that the exercises were done, though my client always expressed clear reluctance.\n\nBefore her exercises, she would often coop herself up in the restroom, refusing to come out. Persistent knocking and questioning made little progress, and I was unsure how to respond. This happened on multiple occasions, leaving her daughter disappointed that her mother had not completed the exercises—a warranted reaction, given that she simply wanted her mother to remain as healthy and strong as possible.\n\nPerhaps feeling pressured by this, I continued pressing my client to complete her exercises. In retrospect, I should have responded with more flexibility. So gradually, rather than pressing her, I waited patiently and allowed her to come out on her own terms, after which I completed the exercises alongside her, sharing the burden rather than merely making her endure them alone. The experience revealed how vulnerable I may be to pressure when doing what seems responsible. But more importantly, I learnt how I must adjust my approach and be flexible despite that when persistence becomes an imposition.\n",
+      "body_sha256": "05796921566a5bd794a2ed6dd67dc763915a4617401d354e5805d188f0f243e7"
+    },
+    {
+      "destination": "schools/roseman/essays/prompt-02.draft.md",
+      "source_section": "Roseman / Social Determinants of Health",
+      "heading_line": 1195,
+      "action": "replace-mismatched-shared-answer",
+      "prompt_inferred": false,
+      "reason": "The short shared service core is not the supplied extended Roseman response.",
+      "word_count": 545,
+      "raw_character_count": 3614,
+      "limit": "500 to 1000 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Social Determinants of Health in Future Practice",
+        "limit": "500 to 1000 words",
+        "themes": [
+          "service",
+          "diversity-equity"
+        ],
+        "text": "RUCOM recognizes the importance of Social Determinants of Health as key drivers of healthcare outcomes, including those in Nevada. As a future physician, how would you seek to address these Social Determinants of Health in your future practice?"
+      },
+      "previous_symlink": "../../../essays/shared-drafts/service-public-health.draft.md",
+      "previous_draft": "# Service / Public Health / Underserved Shared Draft\n\nMy experience working with youth in juvenile hall—many of whom come from under-resourced communities—has brought much of my attention to ACEs: adverse childhood experiences.\n\nThere is no simple explanation for such harmful factors in healthcare, but ACEs are, broadly speaking, begotten by poverty, unsafe housing, community violence, family instability, underfunded schools, and other social conditions. Unfortunately, far too many variables are involved, and condensing these social factors would be forcefully pithy and reductive. That being said, one major failure of current healthcare practice lies in the treatment of downstream manifestations, such as depression, rather than the exploration of upstream factors: what causes them.\n\nKnowing this, as a future physician, I must remember not only to treat the manifestations of ACEs, but also to advocate for healthcare that deals with their root causes. If a physician fails to recognize this, they risk treating only the visible consequences rather than the conditions that produced them.\n",
+      "body_sha256": "8b9aa6b9bf188b6500d07d3e4bc25abd049b3b7c37dc4ee5bbb0d7a81ec8b1e5"
+    },
+    {
+      "destination": "schools/roseman/essays/prompt-03.draft.md",
+      "source_section": "Roseman / Different Culture",
+      "heading_line": 1211,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 646,
+      "raw_character_count": 4020,
+      "limit": "500 to 1000 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Cross-Cultural Interaction",
+        "limit": "500 to 1000 words",
+        "themes": [
+          "diversity-equity",
+          "community"
+        ],
+        "text": "Describe your interactions with someone from a different cultural background or life experience and what you learned from that interaction."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Roseman University College of Medicine - Cross-Cultural Interaction Draft\n\n_Not linked to a shared essay draft: another Roseman University College of Medicine prompt already uses the Diversity / Community Contribution shared draft; same-school prompts stay separate_\n\nWrite your current draft here.\n",
+      "body_sha256": "ae7a9b3e4f5419aabbadfc8e82dbc603938263ce8c5b1f46a6d1e7141bc95b72"
+    },
+    {
+      "destination": "schools/hackensack-meridian/essays/prompt-01.draft.md",
+      "source_section": "Hackensack / Why Hackensack",
+      "heading_line": 1096,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 323,
+      "raw_character_count": 2161,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Why Hackensack Meridian",
+        "limit": "500 words",
+        "themes": [
+          "why-school"
+        ],
+        "text": "Why are you interested in attending the Hackensack Meridian School of Medicine?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Hackensack Meridian School of Medicine - Why Hackensack Meridian Draft\n\nWrite your current draft here.\n",
+      "body_sha256": "0e1aeeb812fcc55c98a93f98695db179e3da89e5311f71e6801cda9c4ab88b06"
+    },
+    {
+      "destination": "schools/hackensack-meridian/essays/prompt-03.draft.md",
+      "source_section": "Hackensack / Pertinent Experiences",
+      "heading_line": 1126,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 453,
+      "raw_character_count": 3011,
+      "limit": "500 words",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Preparation for Advanced Study in Medicine",
+        "limit": "500 words",
+        "themes": [
+          "clinical",
+          "future-goals",
+          "research"
+        ],
+        "text": "Describe your experience with the field of medicine (or a related field) that has prepared you for advanced study in this area. Specifically, how have your life experiences prepared you to pursue a degree in medicine, including: coursework, clinical work, experiences in overcoming adversity, work opportunity, volunteer activities, and/or research experiences?"
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Hackensack Meridian School of Medicine - Preparation for Advanced Study in Medicine Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "05c76a5af8ad5f234b23f4c62e812a6bccaba1bab1a8e318742b9b7a9eaf6b0e"
+    },
+    {
+      "destination": "schools/belmont-frist/essays/prompt-01.draft.md",
+      "source_section": "Belmont / Mission",
+      "heading_line": 906,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 299,
+      "raw_character_count": 1998,
+      "limit": "2000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Most Energizing Belmont Value",
+        "limit": "2000 characters",
+        "themes": [
+          "values",
+          "mission-fit"
+        ],
+        "text": "At FCoM, our mission, vision, and values shape our purpose, set our aspirations, and inform our decisions. Please select which value you find most energizing and why. Discuss how this value has impacted your life. Values: We love learning, Lead by serving, Live with integrity, Heal together in humility, and Welcome difference."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Thomas F. Frist, Jr. College of Medicine at Belmont University - Most Energizing Belmont Value Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "0276ca2d02ab95d9726c5c60bb70075a9cf417cc45836368766f1e7b1d12eb00"
+    },
+    {
+      "destination": "schools/belmont-frist/essays/prompt-02.draft.md",
+      "source_section": "Belmont / Christ",
+      "heading_line": 915,
+      "action": "fill",
+      "prompt_inferred": false,
+      "reason": null,
+      "word_count": 275,
+      "raw_character_count": 1777,
+      "limit": "2000 characters",
+      "warnings": [],
+      "previous_prompt": {
+        "title": "Spiritual Experiences, Faith, or Personal Beliefs",
+        "limit": "2000 characters",
+        "themes": [
+          "values",
+          "future-goals"
+        ],
+        "text": "Our curriculum centers around a whole-person approach to healing in a community of service-learning, inspired by the love and grace of Christ. Discuss how your spiritual experiences, faith, or personal beliefs have influenced your life and your decision to pursue medicine as a career."
+      },
+      "previous_symlink": null,
+      "previous_draft": "# Thomas F. Frist, Jr. College of Medicine at Belmont University - Spiritual Experiences, Faith, or Personal Beliefs Draft\n\n_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_\n\nWrite your current draft here.\n",
+      "body_sha256": "0394b7ea6bd12aa9e4b483023ae9e1ab61a2936a118add59f9b408dd902c7967"
+    }
+  ]
+}

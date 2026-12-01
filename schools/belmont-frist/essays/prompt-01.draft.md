@@ -1,5 +1,9 @@
 # Thomas F. Frist, Jr. College of Medicine at Belmont University - Most Energizing Belmont Value Draft
 
-_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_
+The value I find most agreeable is “Love Learning,” as this has already shaped much of how I understand medicine. Learning, to me, is not merely the passive accumulation of facts before encountering real human interaction. Quality medical education should allow students to learn through patients and communities. Likewise, quality medical care ought to be gestalt in nature: each facet of care must be consciously furthered to improve patient wellbeing, resulting in a practice so integrated that it manifests as equitable care.
 
-Write your current draft here.
+This value has impacted my life most conspicuously through research. In my work on urinary tract infections, a strain I studied failed to exhibit swarming motility. While other strains spread across the agar plate, this mutant remained at the point of inoculation. After repeated literature review, an entire summer of growth curves, and countless agar plates, we have yet to resolve this single question. Unsurprisingly, I was left frustrated. Yet over time, I found myself emotionally invested in the veracity of my results, determined to persist despite the challenges.
+
+Love of learning has also shaped how I approach service. Deliberately broadening one’s perspective, through meaningful conversation with individuals from diverse populations, reveals how we can serve different needs through advocacy. During my service in student government, conversation with students revealed a humiliating lack of menstrual products in restrooms. After planning and budgeting, we installed sanitary pads in the university union and recreation center restrooms.
+
+Learning, in this sense, requires acknowledgement, and therefore humility, before one’s ignorance, especially when questions do not yield to effort quickly. FCoM’s emphasis on loving learning resonates with me because the physician I hope to become must continue this habit: identifying what I do not know, going out of my way to rectify it, and remaining receptive as literature and patients perpetually change.

@@ -1,5 +1,9 @@
 # Thomas F. Frist, Jr. College of Medicine at Belmont University - Spiritual Experiences, Faith, or Personal Beliefs Draft
 
-_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_
+Though I have largely received a secular education, FCoM’s whole-person approach to healing, inspired by the love and grace of Christ, resonates with how I have come to understand medicine. I was not raised in this tradition, but I believe the core values it extols—service, humility, and care for the person before me—are key characteristics in an exemplary physician.
 
-Write your current draft here.
+My hospice volunteering clarified this. Understandably, at ninety-four years old, my hospice client did not enjoy the physical therapy exercises her daughter expected her to complete. Before her exercises, she would often coop herself up in the restroom, refusing to come out. Persistent knocking and questioning made little progress, and I was unsure how to respond.
+
+Perhaps feeling pressured by this, I initially understood perseverance as continuing to press my client to complete her exercises. In retrospect, I should have responded with more flexibility. Gradually, rather than pressing her, I waited patiently and allowed her to come out on her own terms, after which I completed the exercises alongside her, sharing the burden rather than merely making her endure them alone.
+
+This experience taught me that healing cannot be reduced to the body alone. Care requires attention to dignity, fear, family concern, fatigue, and whatever else cannot be reduced to a simple diagnosis. My personal beliefs have therefore led me toward medicine because I see the vocation as one that joins knowledge with action. Medicine requires one to study disease rigorously, while listening to another person’s suffering and remaining accountable for consequences, should they arise. FCoM’s mission resonates with me because it recognizes that the physician must attend to the whole person, not merely the pathology.

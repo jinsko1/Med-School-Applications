@@ -1,3 +1,11 @@
 # Loyola University Chicago Stritch School of Medicine - Jesuit Mission Resonance Draft
 
-Write your current draft here.
+Though I have largely received a secular education, Stritch’s mission as a Jesuit, Catholic medical school, treating medicine in gestalt form—as more than the application of scientific knowledge—resonates with me. Through various experiences, I have come to understand a substantial portion of medicine as the human understanding of values, which an education at Stritch, particularly its emphasis on cura personalis, exemplifies.
+
+My hospice volunteering clarified this. Understandably, at ninety-four years old, my hospice client did not enjoy the physical therapy exercises her daughter expected her to complete. Each time I visited, her daughter reminded me to ensure that the exercises were done, though my client expressed clear reluctance. Before her exercises, she would often coop herself up in the restroom, refusing to come out. Persistent knocking and questioning made little progress, and I was unsure how to respond.
+
+Perhaps feeling pressured by this, I initially understood perseverance as continuing to press my client to complete her exercises. In retrospect, I should have responded with more flexibility. Gradually, rather than pressing her, I waited patiently and allowed her to come out on her own terms, after which I completed the exercises alongside her, sharing the burden rather than merely making her endure them alone. I learnt that humanism in medicine often involves remaining committed while recognizing when persistence becomes an imposition.
+
+Likewise, cura personalis, part of Stritch’s Jesuit identity, agrees with me. Care for the whole person is not, to me, a merely abstract idea. It requires attention to the patient’s body, most definitely, but also to dignity, fear, family concern, and whatever cannot be reduced to a simple diagnosis. Medicine demands scientific rigor, but it also requires humility before another person’s experience.
+
+I was not raised in the Jesuit tradition, but I believe the core values that Stritch extols are key characteristics in an exemplary physician. Moreover, I am very curious about how different students from diverse backgrounds participate in Stritch’s Jesuit identity, given their various religious and philosophical beliefs. I hope my own interest in philosophy and ethics has made me receptive to institutions that ask students what kind of physician they must become, but beyond that, what kind of people they must become.

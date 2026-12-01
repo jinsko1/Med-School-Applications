@@ -1,5 +1,5 @@
 # Albany Medical College - Community Identity Draft
 
-_Not linked to a shared essay draft: another Albany Medical College prompt already uses the Diversity / Community Contribution shared draft; same-school prompts stay separate_
+As a child growing up around the affliction, I identify with the community of families and caregivers shaped by diabetes. My early understanding came through my grandmother, whose sweet blood altered the household rhythms: what was cooked, how adults spoke in low tones, and how my mother cared for her despite being tired and often inconvenienced. I understood illness socially before biologically. It did not belong only to the person afflicted, but to the household.
 
-Write your current draft here.
+Such early influences remained with me through service. I have continued working with individuals affected by diabetes, including a youth in juvenile hall whose restricted activity and diet made the disease feel concrete. During those shared meals, I see the line from my grandmother to the present. Care is ordinary and among the mundane, something as simple as a shared meal. I am involved in this community not as someone who has diabetes, but as someone whose understanding of illness has been shaped by family and service.

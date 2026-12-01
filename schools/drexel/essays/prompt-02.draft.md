@@ -1,5 +1,7 @@
 # Drexel University College of Medicine - Why Drexel and Mission Fit Draft
 
-_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_
+Any attempt to reduce myself to a set of traits would be pitifully lossy, but I would describe myself as curious, reflective, and drawn to the interior lives of others. Much of my time is spent reading and writing, often about subjects in medicine I am presently interested in, or an obstinate problem encountered during research. In UTI research, this has become patience: returning repeatedly to the literature and continuing to ask clinically pertinent questions.
 
-Write your current draft here.
+Service has allowed this curiosity to become transfigured into something concrete. In juvenile hall, I learned how easily a person can be reduced to the most visible part of his history. Hospice volunteering taught me the virtues of being meticulously observant and attentive. Together, these experiences have taught me to ask questions before forming judgments and to remain with discomfort when another person’s lived experience cannot be neatly understood.
+
+Drexel is attractive to me because its mission of collaborative research and cultured inquiry agrees with the kind of physician I hope to become. Foundations and Frontiers, with early clinical exposure, and the Health Advocacy Practicum, would allow me to participate in the endeavor of learning itself. I am also particularly drawn to Drexel’s Medical Humanities program, as I believe medicine requires scientific rigor and reflection upon one’s understanding.

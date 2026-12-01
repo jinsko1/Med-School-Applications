@@ -1,3 +1,7 @@
 # Lewis Katz School of Medicine at Temple University - Campus Interest Draft
 
-Write your current draft here.
+North Philadelphia offers medical education that integrates research and patient care into the curriculum, and for this reason, I have ranked this campus first. As I stated within my primary application, it is my hope to serve underserved communities as a medical professional. Accordingly, I find Temple University Hospital’s role as a leading healthcare provider for underserved populations particularly attractive as an opportunity to gain early exposure, as my work with underserved populations in juvenile hall has deepened my desire to serve in such communities.
+
+Quality medical education should not merely consist of the passive reception of drab information, but rather, it should be grounded in real human interaction. Students should learn through patients, and on a larger scale, communities and populations. At the North Philadelphia campus, I hope to take advantage of hands-on clinical learning through Temple University Hospital, Temple Health hospitals, and other Katz-affiliated learning sites, settings which would expose me to myriad social circumstances that act as barriers to care.
+
+I am particularly interested in MERB because it would allow me to continue the kind of clinically pertinent research that I conducted during my undergraduate years. I hope to bring to Katz a willingness to learn actively and serve patiently. In return, I believe the North Philadelphia campus would train me to become a physician who embodies scientific rigor and community practice.

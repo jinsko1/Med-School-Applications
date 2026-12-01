@@ -1,0 +1,79 @@
+name: Deploy Hugo Book site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/deploy-hugo-site.yml"
+      - "data/**"
+      - "docs/**"
+      - "essays/**"
+      - "schools/**"
+      - "scripts/enrich_school_metadata.py"
+      - "scripts/admissions_estimates.py"
+      - "scripts/fetch_school_research_papers.py"
+      - "scripts/render_review_site.py"
+      - "scripts/build_review_content.py"
+      - "scripts/import_essay_collection.py"
+      - "scripts/sync_shared_essay_drafts.py"
+      - "site/**"
+      - "tests/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: "0.170.1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned Hugo binary
+        run: |
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/hugo.tar.gz" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/hugo_checksums.txt" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_checksums.txt"
+          EXPECTED=$(awk "/ hugo_${HUGO_VERSION}_linux-amd64.tar.gz\$/ {print \$1}" "$RUNNER_TEMP/hugo_checksums.txt")
+          test -n "$EXPECTED"
+          echo "$EXPECTED  $RUNNER_TEMP/hugo.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP" hugo
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Test review exporter
+        run: python3 -m unittest discover -s tests -v
+      - name: Build Hugo Book site
+        run: python3 scripts/render_review_site.py
+      - name: Verify Hugo is the published homepage
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          site = Path('.review-build/public')
+          homepage = (site / 'index.html').read_text()
+          assert 'book-kind-home' in homepage and 'book-menu' in homepage, 'Homepage is not Hugo Book'
+          assert "Jin's Recommendation Materials" not in homepage, 'Retired homepage was generated'
+          assert (site / 'CNAME').read_text().strip() == 'recs.jinsko.com'
+          assert not list(site.rglob('*.pdf')), 'Private source PDFs must not be published'
+          PY
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: .review-build/public
+      - id: deployment
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

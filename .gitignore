@@ -5,7 +5,16 @@ artifacts/browser/
 .DS_Store
 __pycache__/
 *.pyc
+.venv/
+/Resume/*.aux
+/Resume/*.log
+/Resume/*.out
+/Resume/*.synctex.gz
 *draft [0-9].md
 review/
+.review-build/
+/site/public/
+/site/resources/
+/site/.hugo_build.lock
 archive/inactive-schools-*/
 ~$*.xlsx

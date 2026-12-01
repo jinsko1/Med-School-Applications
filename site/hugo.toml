@@ -1,0 +1,46 @@
+baseURL = 'https://recs.jinsko.com/'
+title = 'Application Notebook'
+locale = 'en-US'
+contentDir = '../.review-build/content'
+publishDir = '../review'
+resourceDir = '../.review-build/resources'
+disableKinds = ['taxonomy', 'term', 'rss', 'sitemap']
+
+[outputs]
+home = ['html']
+section = ['html']
+page = ['html']
+
+[params]
+BookTheme = 'light'
+BookSection = '/'
+BookSearch = true
+BookToC = true
+BookBreadcrumbs = true
+BookComments = false
+BookServiceWorker = false
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
+
+# The unmodified theme is vendored. Publish only the optional asset we use.
+[module]
+[[module.imports]]
+path = 'hugo-book'
+[[module.imports.mounts]]
+source = 'assets'
+target = 'assets'
+[[module.imports.mounts]]
+source = 'layouts'
+target = 'layouts'
+[[module.imports.mounts]]
+source = 'i18n'
+target = 'i18n'
+[[module.imports.mounts]]
+source = 'static'
+target = 'static'
+files = ['minisearch.min.js']

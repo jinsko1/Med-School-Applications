@@ -1,5 +1,11 @@
 # University of Wisconsin School of Medicine and Public Health - Mission Fit Draft
 
-_Not linked to a shared essay draft: this prompt is too school-specific or personally open-ended to share safely_
+As exemplified by its service to communities, outstanding education, and research, UW SMPH’s mission would train me to become the kind of physician I hope to be. As the nation’s first school of medicine and public health, UW SMPH appears particularly well suited to how I have come to understand medicine. Medicine does not consist of biology alone, but is a discipline inextricable from widespread social issues.
 
-Write your current draft here.
+Quality medical care ought to be gestalt in nature: each facet of care must be consciously furthered to improve patient wellbeing, resulting in a practice so integrated that it manifests as equitable care. My service in juvenile hall taught me how easily a person can be reduced to the most visible or troubling part of his history. I was especially struck by A. He had endured what no child deserves to endure, and had been convicted of attempted murder—the charge that brought him there. And yet, in casual conversation, one would never discern such a grave history. By degrees, through card games, conversations, and his art, I came to know him beyond his charge. In juvenile hall, I witnessed how myriad conditions—institutions, family history, school access, etc.—could stifle a youth’s wellbeing long before any formal system of judgment.
+
+Likewise, student advocacy showed me how meaningful questions, while remembering that one works in service beneath the served, reveal needs that may otherwise have remained unnoticed. I believe this agrees with UW SMPH’s emphasis on public health, as it trains students to think beyond the singular patient, extending awareness to the community level and larger social conditions.
+
+My research also makes UW SMPH attractive to me. I study UTI virulence factors, specifically motility, and am interested in pathogenesis. Research has taught me patience and humility before my own ignorance. I would hope to continue asking clinically pertinent questions in an environment where basic, clinical, translational, and population research amalgamate.
+
+UW SMPH’s ForWard Curriculum, integrating basic and clinical sciences with public health, agrees with my philosophy of medical education. I do not wish to be a passive receiver of drab information; I wish to participate in the endeavor of learning itself, through patients and larger communities. I hope to bring to UW SMPH a willingness to learn actively and serve patiently.

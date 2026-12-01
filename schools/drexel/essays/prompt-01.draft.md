@@ -1,1 +1,7 @@
-../../../essays/shared-drafts/current-and-gap-year.draft.md
+# Drexel University College of Medicine - Campus Interest Draft
+
+The Philadelphia campus offers medical education that integrates clinical education, community engagement, and patient care into the curriculum, and for this reason, I have ranked this campus first. As I stated within my primary application, it is my hope to serve underserved communities as a medical professional. Accordingly, I find the Philadelphia campus’s proximity to Drexel’s community-facing opportunities particularly attractive, as my work with underserved populations in juvenile hall has deepened my desire to serve in such communities.
+
+Quality medical education should not merely consist of the passive reception of drab information, but rather, it should be grounded in real human interaction. Students should learn through patients, and on a larger scale, communities and populations. At the Philadelphia campus, I hope to take advantage of opportunities like the Health Advocacy Practicum and Health Outreach Project clinics, settings which would expose me to myriad social circumstances that act as barriers to care.
+
+I am also particularly interested in the Health Sciences Building because its simulation, anatomy, and wet lab spaces would allow me to continue learning actively while remaining grounded in clinical practice. I hope to bring to Drexel a willingness to learn actively and serve patiently. In return, I believe the Philadelphia campus would train me to become a physician who embodies scientific rigor and community practice.
