@@ -90,10 +90,16 @@ def status_text(record: dict | None) -> str:
     if not record:
         return "Awaiting decision"
     stage = record["status"]
-    if stage not in {"interviewed", "rejected"}:
+    labels = {
+        "interviewed": ("Interviewed", "interviewed_on"),
+        "rejected": ("Rejected", "rejected_on"),
+        "interview_hold": ("Interview Hold", "hold_on"),
+    }
+    if stage not in labels:
         raise ValueError(f"Unsupported application status: {stage}")
-    text = badge(stage, stage.title())
-    event_date = record.get("interviewed_on" if stage == "interviewed" else "rejected_on")
+    label, date_key = labels[stage]
+    text = badge(stage.replace("_", "-"), label)
+    event_date = record.get(date_key)
     if event_date:
         text += f" ({event_date})"
     return text

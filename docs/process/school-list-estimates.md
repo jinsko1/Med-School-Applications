@@ -6,6 +6,7 @@ The percentages shown in the review index are heuristic planning estimates, not 
 Known outcomes and interviews take precedence over pre-interview estimates. These rules apply both when enriching metadata and when rendering, so a deployment or a status-only edit cannot silently restore a stale estimate.
 
 - A reported rejection displays `0%` for this cycle, not an estimate about future applications.
+- An interview hold is labeled separately with its reported event date. It is not treated as an interview, admissions waitlist, or rejection, and does not receive a made-up probability adjustment; the existing unvalidated pre-interview heuristic remains visible with an explanation.
 - After an interview, a sourced historical offer/interview rate is shown as a **cohort benchmark**, not a personalized probability. Without offer counts the figure is `Unknown`; enrolled/interviewed is not an acceptance rate.
 - Unchanged schools retain their old pre-interview heuristics. One school's decision is not used to invent a multiplier for other schools. No timing penalty is inferred solely from today's date or a lack of reported interviews.
 - Baseline figures are preserved in `pre_interview_admit_chance` for provenance and for correcting a mistakenly recorded status.

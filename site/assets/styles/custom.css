@@ -5,6 +5,7 @@
 }
 .review-status-complete { color: #21713d; }
 .review-status-interviewed { color: #175d9a; }
+.review-status-interview-hold { color: #8a5700; }
 .review-status-rejected { color: #a52b2b; }
 /* Keep the school table inside the theme's horizontal scroller on phones. */
 @media screen and (max-width: 56rem) {

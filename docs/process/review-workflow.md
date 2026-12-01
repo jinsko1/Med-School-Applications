@@ -60,7 +60,7 @@ Targeted export refreshes the chosen drafts and all other linked drafts that res
 Existing URLs such as `/schools/wisconsin/essays/prompt-01.draft.html` are preserved. `/essays.html` remains an alias of the homepage.
 
 ## Track Application Outcomes
-Record outcomes in `data/school_application_status.json`. Supported statuses are `interviewed` and `rejected`. Use `interviewed_on` or `rejected_on` for a known event date; use `reported_on` when only the date the outcome was reported is known. Reporting dates are not displayed as event dates.
+Record outcomes in `data/school_application_status.json`. Supported statuses are `interviewed`, `interview_hold`, and `rejected`. Use `interviewed_on`, `hold_on`, or `rejected_on` for a known event date; use `reported_on` when only the date the outcome was reported is known. Reporting dates are not displayed as event dates. An interview hold is displayed separately from an interview invitation, waitlist, or rejection; its unvalidated pre-interview planning figure is retained rather than replaced with a post-interview rate.
 
 Secondary essay completion stays in `data/school_completion_status.json` and is independent of admissions outcomes.
 

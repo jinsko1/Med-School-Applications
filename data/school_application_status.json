@@ -10,5 +10,13 @@
   "george-washington": {
     "status": "rejected",
     "reported_on": "2026-12-01"
+  },
+  "ucsd": {
+    "status": "interview_hold",
+    "hold_on": "2026-10-16"
+  },
+  "tulane": {
+    "status": "interview_hold",
+    "hold_on": "2026-11-02"
   }
 }

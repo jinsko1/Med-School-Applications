@@ -97,6 +97,20 @@ class ReviewContentTests(unittest.TestCase):
         self.assertEqual(export_site(self.root)["written_pages"], 0)
         self.assertEqual(path.stat().st_mtime_ns, before)
 
+    def test_interview_hold_date_is_shown_on_overview_school_and_essays(self):
+        self.write_json("school_application_status.json", {
+            "alpha": {"status": "interview_hold", "hold_on": "2026-10-16"},
+            "beta": {"status": "interview_hold", "hold_on": "2026-11-02"},
+        })
+        export_site(self.root)
+        for slug, event_date in [("alpha", "2026-10-16"), ("beta", "2026-11-02")]:
+            for path in ("_index.md", f"schools/{slug}/_index.md", f"schools/{slug}/prompt-01.draft.md"):
+                content = self.generated(path)
+                self.assertIn('review-status "interview-hold" "Interview Hold"', content)
+                self.assertIn(event_date, content)
+                self.assertNotIn('review-status "interviewed"', content)
+                self.assertNotIn('review-status "rejected"', content)
+
     def test_offloaded_flag_does_not_hide_readable_essay(self):
         with patch("build_review_content.Path.stat", return_value=SimpleNamespace(st_flags=0x40000000)), \
              patch("build_review_content.subprocess.run", return_value=SimpleNamespace(stdout="Actual essay text")):

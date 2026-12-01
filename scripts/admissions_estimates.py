@@ -48,6 +48,17 @@ def apply_application_chance(school: dict, status: dict | None, reference: dict 
                 "This is a known outcome, not an estimate of your competitiveness in future cycles."
             ),
         )
+    elif stage == "interview_hold":
+        result.update(
+            estimated_admit_chance_label="pre-interview hold; unvalidated planning heuristic",
+            estimated_admit_chance_kind="interview_hold_heuristic",
+            estimated_admit_chance_basis=(
+                "You reported an interview hold, not an interview invitation, admissions waitlist, or rejection. "
+                "No validated hold-specific probability is available here. The displayed figure remains the "
+                "original unvalidated pre-interview planning estimate, not a post-interview offer rate. "
+                + result.get("estimated_admit_chance_basis", "")
+            ),
+        )
     elif stage == "interviewed":
         result.update(
             estimated_admit_chance_percent=None,

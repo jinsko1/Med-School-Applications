@@ -61,6 +61,17 @@ class ApplicationChanceTests(unittest.TestCase):
                     **self.reference, "offers": offers, "interviews": interviews,
                 })
 
+    def test_interview_hold_keeps_baseline_not_postinterview_rate(self):
+        result = apply_application_chance(self.school, {"status": "interview_hold"}, self.reference)
+        self.assertEqual(chance_display(result), "~1%")
+        self.assertEqual(result["estimated_admit_chance_kind"], "interview_hold_heuristic")
+        self.assertIn("not an interview invitation", result["estimated_admit_chance_basis"])
+        self.assertEqual(result["estimated_admit_chance_sources"], [])
+        self.assertEqual(result, apply_application_chance(result, {"status": "interview_hold"}, self.reference))
+        self.assertEqual(chance_display(apply_application_chance(result, {"status": "interviewed"}, self.reference)), "~50%")
+        self.assertEqual(chance_display(apply_application_chance(result, {"status": "rejected"}, self.reference)), "0%")
+        self.assertEqual(apply_application_chance(result, None, None)["estimated_admit_chance_basis"], "Old heuristic")
+
 
 if __name__ == "__main__":
     unittest.main()
