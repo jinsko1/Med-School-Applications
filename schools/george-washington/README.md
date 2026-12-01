@@ -38,4 +38,4 @@
 
 ## School Metadata
 - Why-school fact: GW is located a few blocks from the White House and pairs public-health/policy proximity with a 17,000+ square-foot Clinical Learning and Simulation Skills Center.
-- Heuristic list estimate: ~2%
+- Admissions figure: 0% (known rejection)

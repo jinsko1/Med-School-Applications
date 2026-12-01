@@ -2029,15 +2029,28 @@
     ],
     "why_school_fact": "GW is located a few blocks from the White House and pairs public-health/policy proximity with a 17,000+ square-foot Clinical Learning and Simulation Skills Center.",
     "why_school_fact_source": "Cached 2027 MSAR profile plus official admissions page listed in this school metadata.",
-    "estimated_admit_chance_percent": 2,
-    "estimated_admit_chance_label": "reach",
-    "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style total applicant/interview/matriculant counts (17194 applied, 746 interviewed, 130 matriculated when available), school medians GPA 3.9 / MCAT 515, private or geography-neutral pool, and research alignment, service alignment, public-health alignment.",
+    "estimated_admit_chance_percent": 0,
+    "estimated_admit_chance_label": "known rejection",
+    "estimated_admit_chance_basis": "0% for this application cycle because you reported a rejection. This is a known outcome, not an estimate of your competitiveness in future cycles.",
     "estimated_admit_chance_assumptions": {
       "resident_state": "CA",
       "gpa": 3.73,
       "mcat": 520,
       "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
-    }
+    },
+    "estimated_admit_chance_kind": "known_outcome",
+    "pre_interview_admit_chance": {
+      "estimated_admit_chance_percent": 2,
+      "estimated_admit_chance_label": "reach",
+      "estimated_admit_chance_basis": "Heuristic, not a true admissions probability. Assumes CA resident, GPA 3.73, MCAT 520, and strong research/service/clinical fit. Uses cached 2027 MSAR-style total applicant/interview/matriculant counts (17194 applied, 746 interviewed, 130 matriculated when available), school medians GPA 3.9 / MCAT 515, private or geography-neutral pool, and research alignment, service alignment, public-health alignment.",
+      "estimated_admit_chance_assumptions": {
+        "resident_state": "CA",
+        "gpa": 3.73,
+        "mcat": 520,
+        "profile": "California applicant with strong research, clinical exposure, service with vulnerable communities, student advocacy, teaching, leadership, and scientific communication."
+      }
+    },
+    "estimated_admit_chance_sources": []
   },
   {
     "name": "California Northstate University College of Medicine",
