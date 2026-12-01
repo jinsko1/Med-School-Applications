@@ -11,7 +11,7 @@ __pycache__/
 /Resume/*.out
 /Resume/*.synctex.gz
 *draft [0-9].md
-review/
+/review/
 .review-build/
 /site/public/
 /site/resources/

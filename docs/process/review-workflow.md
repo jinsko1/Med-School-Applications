@@ -106,7 +106,13 @@ python3 scripts/import_essay_collection.py data/essay-imports/2026-12-01-mapping
 Add `--apply` only after reviewing a new mapping. The audit report in `data/essay-imports/2026-12-01-report.json` preserves prior draft text, symlink destinations, source hashes and section locations, inferred prompts, unmatched placeholders, and length warnings. The report and raw source collection are not exported to the website. GitHub Actions does not rerun imports or need access to the external source file.
 
 ## Privacy
-The site retains `noindex, nofollow` metadata and a disallow-all `robots.txt`. These discourage indexing but are **not access control**. A publicly hosted review site, including its local search index, exposes the exported essay text to anyone who can access its URL. The migration does not change hosting permissions or deploy anything automatically from your machine.
+Every HTML page, including the homepage, school dashboards, essays, research pages, 404 page, and legacy redirects, carries `noindex, nofollow, nosnippet, noimageindex` directives for general robots, Googlebot, and Bingbot. A shared partial prevents redirect pages from losing the policy. Sitemap and RSS generation remain disabled.
+
+`robots.txt` deliberately allows HTML crawling so search engines can read and honor `noindex`; a blanket `Disallow: /` would prevent this and can leave URL-only results in search. Raw JSON search data, XML and PDF URLs are disallowed instead. This does not disable Hugo Book's browser-side search. See [Google's noindex documentation](https://developers.google.com/search/docs/crawling-indexing/block-indexing) and [Bing's removal guidance](https://www.bing.com/webmasters/help/block-urls-from-bing-264e560a).
+
+GitHub Actions runs `python3 scripts/check_indexing_policy.py .review-build/public` before every deployment and refuses to publish if any HTML page lacks the directives, crawl rules hide those directives, or sitemap/RSS XML reappears.
+
+These are search-engine instructions, **not access control or a guarantee against noncompliant crawlers**. The site and its search index remain publicly accessible by URL. Authentication/password protection is required for actual privacy; a private source repository alone does not make a Pages website private. Existing search listings, if any, disappear only after recrawling or a removal request through the relevant webmaster console. No Google Search Console or Bing Webmaster Tools account was accessed or removal request submitted here.
 
 ## Best Practice
 - Share a deployed essay URL or print the essay to PDF from your browser; a lone HTML file does not include the shared theme assets

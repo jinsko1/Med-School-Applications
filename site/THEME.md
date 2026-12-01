@@ -9,7 +9,7 @@ The upstream MIT license is included. The vendored release makes local and CI bu
 Keep theme files unchanged. Site-specific additions use Hugo Book's supported extension points:
 
 - `assets/styles/custom.css`: status colors, a mobile-width fix, and print-only adjustments.
-- `layouts/_partials/docs/inject/head.html`: no-index metadata.
+- `layouts/_partials/docs/inject/head.html` and `layouts/_partials/review/robots.html`: shared search-exclusion metadata for every HTML page, also used by the legacy alias.
 - `layouts/_partials/docs/html-head-favicon.html`: use the applicant's PNG instead of the theme's favicon.
 - `layouts/_shortcodes/review-status.html`: completion and application-status indicators.
 - `layouts/alias.html`: keep the legacy `essays.html` redirect on the current host during local previews.

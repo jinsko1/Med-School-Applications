@@ -14,6 +14,7 @@ on:
       - "scripts/fetch_school_research_papers.py"
       - "scripts/render_review_site.py"
       - "scripts/build_review_content.py"
+      - "scripts/check_indexing_policy.py"
       - "scripts/import_essay_collection.py"
       - "scripts/sync_shared_essay_drafts.py"
       - "site/**"
@@ -57,7 +58,7 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Build Hugo Book site
         run: python3 scripts/render_review_site.py
-      - name: Verify Hugo is the published homepage
+      - name: Verify Hugo homepage and no-index policy
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -68,6 +69,7 @@ jobs:
           assert (site / 'CNAME').read_text().strip() == 'recs.jinsko.com'
           assert not list(site.rglob('*.pdf')), 'Private source PDFs must not be published'
           PY
+          python3 scripts/check_indexing_policy.py .review-build/public
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

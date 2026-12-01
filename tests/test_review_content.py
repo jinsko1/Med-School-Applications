@@ -11,6 +11,7 @@ from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build_review_content import export_site, publish_output, read_draft
+from check_indexing_policy import validate_site
 
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -195,6 +196,7 @@ class ReviewContentTests(unittest.TestCase):
         self.assertFalse((output / "mermaid.min.js").exists())
         self.assertFalse((output / "katex").exists())
         self.assertFalse(list(output.rglob("*.pdf")))
+        self.assertGreater(validate_site(output), 5)
 
     def test_inferred_prompt_is_labeled_without_publishing_guessed_question(self):
         schools = json.loads((self.root / "data/schools.json").read_text())

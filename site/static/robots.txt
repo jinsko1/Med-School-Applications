@@ -1,2 +1,7 @@
+# HTML must remain crawlable so search engines can read its noindex directives.
+# Blocking all crawling can leave URLs in search results without page content.
+# https://developers.google.com/search/docs/crawling-indexing/block-indexing
 User-agent: *
-Disallow: /
+Disallow: /*.json
+Disallow: /*.xml
+Disallow: /*.pdf
